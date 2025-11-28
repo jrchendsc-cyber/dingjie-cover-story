@@ -1,40 +1,4 @@
 <html lang="zh-TW"><head>
-
-<script class="injected-ffc2e83d85">
-(function(){'use strict';function q(b){var c=0;return function(){return c<b.length?{done:!1,value:b[c++]}:{done:!0}}}function t(b){var c=typeof Symbol!="undefined"&&Symbol.iterator&&b[Symbol.iterator];if(c)return c.call(b);if(typeof b.length=="number")return{next:q(b)};throw Error(String(b)+" is not an iterable or ArrayLike");}var u=typeof Object.defineProperties=="function"?Object.defineProperty:function(b,c,g){if(b==Array.prototype||b==Object.prototype)return b;b[c]=g.value;return b};
-function v(b){b=["object"==typeof globalThis&&globalThis,b,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var c=0;c<b.length;++c){var g=b[c];if(g&&g.Math==Math)return g}throw Error("Cannot find global object");}var w=v(this);function x(b,c){if(c)a:{var g=w;b=b.split(".");for(var h=0;h<b.length-1;h++){var l=b[h];if(!(l in g))break a;g=g[l]}b=b[b.length-1];h=g[b];c=c(h);c!=h&&c!=null&&u(g,b,{configurable:!0,writable:!0,value:c})}}
-function y(){this.j=!1;this.g=null;this.u=void 0;this.h=1;this.v=this.l=0;this.i=null}function z(b){if(b.j)throw new TypeError("Generator is already running");b.j=!0}y.prototype.o=function(b){this.u=b};function A(b,c){b.i={I:c,J:!0};b.h=b.l||b.v}y.prototype.return=function(b){this.i={return:b};this.h=this.v};function B(b){this.g=new y;this.h=b}function E(b,c){z(b.g);var g=b.g.g;if(g)return F(b,"return"in g?g["return"]:function(h){return{value:h,done:!0}},c,b.g.return);b.g.return(c);return G(b)}
-function F(b,c,g,h){try{var l=c.call(b.g.g,g);if(!(l instanceof Object))throw new TypeError("Iterator result "+l+" is not an object");if(!l.done)return b.g.j=!1,l;var m=l.value}catch(f){return b.g.g=null,A(b.g,f),G(b)}b.g.g=null;h.call(b.g,m);return G(b)}function G(b){for(;b.g.h;)try{var c=b.h(b.g);if(c)return b.g.j=!1,{value:c.value,done:!1}}catch(g){b.g.u=void 0,A(b.g,g)}b.g.j=!1;if(b.g.i){c=b.g.i;b.g.i=null;if(c.J)throw c.I;return{value:c.return,done:!0}}return{value:void 0,done:!0}}
-function H(b){this.next=function(c){z(b.g);b.g.g?c=F(b,b.g.g.next,c,b.g.o):(b.g.o(c),c=G(b));return c};this.throw=function(c){z(b.g);b.g.g?c=F(b,b.g.g["throw"],c,b.g.o):(A(b.g,c),c=G(b));return c};this.return=function(c){return E(b,c)};this[Symbol.iterator]=function(){return this}}function I(b){function c(h){return b.next(h)}function g(h){return b.throw(h)}return new Promise(function(h,l){function m(f){f.done?h(f.value):Promise.resolve(f.value).then(c,g).then(m,l)}m(b.next())})}
-x("Symbol",function(b){function c(m){if(this instanceof c)throw new TypeError("Symbol is not a constructor");return new g(h+(m||"")+"_"+l++,m)}function g(m,f){this.g=m;u(this,"description",{configurable:!0,writable:!0,value:f})}if(b)return b;g.prototype.toString=function(){return this.g};var h="jscomp_symbol_"+(Math.random()*1E9>>>0)+"_",l=0;return c});
-x("Symbol.iterator",function(b){if(b)return b;b=Symbol("Symbol.iterator");u(Array.prototype,b,{configurable:!0,writable:!0,value:function(){return J(q(this))}});return b});function J(b){b={next:b};b[Symbol.iterator]=function(){return this};return b}
-x("Promise",function(b){function c(f){this.h=0;this.i=void 0;this.g=[];this.u=!1;var a=this.j();try{f(a.resolve,a.reject)}catch(d){a.reject(d)}}function g(){this.g=null}function h(f){return f instanceof c?f:new c(function(a){a(f)})}if(b)return b;g.prototype.h=function(f){if(this.g==null){this.g=[];var a=this;this.i(function(){a.l()})}this.g.push(f)};var l=w.setTimeout;g.prototype.i=function(f){l(f,0)};g.prototype.l=function(){for(;this.g&&this.g.length;){var f=this.g;this.g=[];for(var a=0;a<f.length;++a){var d=
-f[a];f[a]=null;try{d()}catch(e){this.j(e)}}}this.g=null};g.prototype.j=function(f){this.i(function(){throw f;})};c.prototype.j=function(){function f(e){return function(k){d||(d=!0,e.call(a,k))}}var a=this,d=!1;return{resolve:f(this.D),reject:f(this.l)}};c.prototype.D=function(f){if(f===this)this.l(new TypeError("A Promise cannot resolve to itself"));else if(f instanceof c)this.G(f);else{a:switch(typeof f){case "object":var a=f!=null;break a;case "function":a=!0;break a;default:a=!1}a?this.C(f):this.o(f)}};
-c.prototype.C=function(f){var a=void 0;try{a=f.then}catch(d){this.l(d);return}typeof a=="function"?this.H(a,f):this.o(f)};c.prototype.l=function(f){this.v(2,f)};c.prototype.o=function(f){this.v(1,f)};c.prototype.v=function(f,a){if(this.h!=0)throw Error("Cannot settle("+f+", "+a+"): Promise already settled in state"+this.h);this.h=f;this.i=a;this.h===2&&this.F();this.K()};c.prototype.F=function(){var f=this;l(function(){if(f.B()){var a=w.console;typeof a!=="undefined"&&a.error(f.i)}},1)};c.prototype.B=
-function(){if(this.u)return!1;var f=w.CustomEvent,a=w.Event,d=w.dispatchEvent;if(typeof d==="undefined")return!0;typeof f==="function"?f=new f("unhandledrejection",{cancelable:!0}):typeof a==="function"?f=new a("unhandledrejection",{cancelable:!0}):(f=w.document.createEvent("CustomEvent"),f.initCustomEvent("unhandledrejection",!1,!0,f));f.promise=this;f.reason=this.i;return d(f)};c.prototype.K=function(){if(this.g!=null){for(var f=0;f<this.g.length;++f)m.h(this.g[f]);this.g=null}};var m=new g;c.prototype.G=
-function(f){var a=this.j();f.A(a.resolve,a.reject)};c.prototype.H=function(f,a){var d=this.j();try{f.call(a,d.resolve,d.reject)}catch(e){d.reject(e)}};c.prototype.then=function(f,a){function d(n,r){return typeof n=="function"?function(C){try{e(n(C))}catch(D){k(D)}}:r}var e,k,p=new c(function(n,r){e=n;k=r});this.A(d(f,e),d(a,k));return p};c.prototype.catch=function(f){return this.then(void 0,f)};c.prototype.A=function(f,a){function d(){switch(e.h){case 1:f(e.i);break;case 2:a(e.i);break;default:throw Error("Unexpected state: "+
-e.h);}}var e=this;this.g==null?m.h(d):this.g.push(d);this.u=!0};c.resolve=h;c.reject=function(f){return new c(function(a,d){d(f)})};c.race=function(f){return new c(function(a,d){for(var e=t(f),k=e.next();!k.done;k=e.next())h(k.value).A(a,d)})};c.all=function(f){var a=t(f),d=a.next();return d.done?h([]):new c(function(e,k){function p(C){return function(D){n[C]=D;r--;r==0&&e(n)}}var n=[],r=0;do n.push(void 0),r++,h(d.value).A(p(n.length-1),k),d=a.next();while(!d.done)})};return c});
-function K(b,c){return Object.prototype.hasOwnProperty.call(b,c)}x("Object.is",function(b){return b?b:function(c,g){return c===g?c!==0||1/c===1/g:c!==c&&g!==g}});x("Array.prototype.includes",function(b){return b?b:function(c,g){var h=this;h instanceof String&&(h=String(h));var l=h.length;g=g||0;for(g<0&&(g=Math.max(g+l,0));g<l;g++){var m=h[g];if(m===c||Object.is(m,c))return!0}return!1}});
-x("String.prototype.includes",function(b){return b?b:function(c,g){if(this==null)throw new TypeError("The 'this' value for String.prototype.includes must not be null or undefined");if(c instanceof RegExp)throw new TypeError("First argument to String.prototype.includes must not be a regular expression");return this.indexOf(c,g||0)!==-1}});
-x("WeakMap",function(b){function c(d){this.g=(a+=Math.random()+1).toString();if(d){d=t(d);for(var e;!(e=d.next()).done;)e=e.value,this.set(e[0],e[1])}}function g(){}function h(d){var e=typeof d;return e==="object"&&d!==null||e==="function"}function l(d){if(!K(d,f)){var e=new g;u(d,f,{value:e})}}function m(d){var e=Object[d];e&&(Object[d]=function(k){if(k instanceof g)return k;Object.isExtensible(k)&&l(k);return e(k)})}if(function(){if(!b||!Object.seal)return!1;try{var d=Object.seal({}),e=Object.seal({}),
-k=new b([[d,2],[e,3]]);if(k.get(d)!=2||k.get(e)!=3)return!1;k.delete(d);k.set(e,4);return!k.has(d)&&k.get(e)==4}catch(p){return!1}}())return b;var f="$jscomp_hidden_"+Math.random();m("freeze");m("preventExtensions");m("seal");var a=0;c.prototype.set=function(d,e){if(!h(d))throw Error("Invalid WeakMap key");l(d);if(!K(d,f))throw Error("WeakMap key fail: "+d);d[f][this.g]=e;return this};c.prototype.get=function(d){return h(d)&&K(d,f)?d[f][this.g]:void 0};c.prototype.has=function(d){return h(d)&&K(d,
-f)&&K(d[f],this.g)};c.prototype.delete=function(d){return h(d)&&K(d,f)&&K(d[f],this.g)?delete d[f][this.g]:!1};return c});
-x("Map",function(b){function c(){var a={};return a.m=a.next=a.head=a}function g(a,d){var e=a[1];return J(function(){if(e){for(;e.head!=a[1];)e=e.m;for(;e.next!=e.head;)return e=e.next,{done:!1,value:d(e)};e=null}return{done:!0,value:void 0}})}function h(a,d){var e=d&&typeof d;e=="object"||e=="function"?m.has(d)?e=m.get(d):(e=""+ ++f,m.set(d,e)):e="p_"+d;var k=a[0][e];if(k&&K(a[0],e))for(a=0;a<k.length;a++){var p=k[a];if(d!==d&&p.key!==p.key||d===p.key)return{id:e,list:k,index:a,entry:p}}return{id:e,
-list:k,index:-1,entry:void 0}}function l(a){this[0]={};this[1]=c();this.size=0;if(a){a=t(a);for(var d;!(d=a.next()).done;)d=d.value,this.set(d[0],d[1])}}if(function(){if(!b||typeof b!="function"||!b.prototype.entries||typeof Object.seal!="function")return!1;try{var a=Object.seal({x:4}),d=new b(t([[a,"s"]]));if(d.get(a)!="s"||d.size!=1||d.get({x:4})||d.set({x:4},"t")!=d||d.size!=2)return!1;var e=d.entries(),k=e.next();if(k.done||k.value[0]!=a||k.value[1]!="s")return!1;k=e.next();return k.done||k.value[0].x!=
-4||k.value[1]!="t"||!e.next().done?!1:!0}catch(p){return!1}}())return b;var m=new WeakMap;l.prototype.set=function(a,d){a=a===0?0:a;var e=h(this,a);e.list||(e.list=this[0][e.id]=[]);e.entry?e.entry.value=d:(e.entry={next:this[1],m:this[1].m,head:this[1],key:a,value:d},e.list.push(e.entry),this[1].m.next=e.entry,this[1].m=e.entry,this.size++);return this};l.prototype.delete=function(a){a=h(this,a);return a.entry&&a.list?(a.list.splice(a.index,1),a.list.length||delete this[0][a.id],a.entry.m.next=a.entry.next,
-a.entry.next.m=a.entry.m,a.entry.head=null,this.size--,!0):!1};l.prototype.clear=function(){this[0]={};this[1]=this[1].m=c();this.size=0};l.prototype.has=function(a){return!!h(this,a).entry};l.prototype.get=function(a){return(a=h(this,a).entry)&&a.value};l.prototype.entries=function(){return g(this,function(a){return[a.key,a.value]})};l.prototype.keys=function(){return g(this,function(a){return a.key})};l.prototype.values=function(){return g(this,function(a){return a.value})};l.prototype.forEach=
-function(a,d){for(var e=this.entries(),k;!(k=e.next()).done;)k=k.value,a.call(d,k[1],k[0],this)};l.prototype[Symbol.iterator]=l.prototype.entries;var f=0;return l});
-x("Set",function(b){function c(g){this.g=new Map;if(g){g=t(g);for(var h;!(h=g.next()).done;)this.add(h.value)}this.size=this.g.size}if(function(){if(!b||typeof b!="function"||!b.prototype.entries||typeof Object.seal!="function")return!1;try{var g=Object.seal({x:4}),h=new b(t([g]));if(!h.has(g)||h.size!=1||h.add(g)!=h||h.size!=1||h.add({x:4})!=h||h.size!=2)return!1;var l=h.entries(),m=l.next();if(m.done||m.value[0]!=g||m.value[1]!=g)return!1;m=l.next();return m.done||m.value[0]==g||m.value[0].x!=4||
-m.value[1]!=m.value[0]?!1:l.next().done}catch(f){return!1}}())return b;c.prototype.add=function(g){g=g===0?0:g;this.g.set(g,g);this.size=this.g.size;return this};c.prototype.delete=function(g){g=this.g.delete(g);this.size=this.g.size;return g};c.prototype.clear=function(){this.g.clear();this.size=0};c.prototype.has=function(g){return this.g.has(g)};c.prototype.entries=function(){return this.g.entries()};c.prototype.values=function(){return this.g.values()};c.prototype.keys=c.prototype.values;c.prototype[Symbol.iterator]=
-c.prototype.values;c.prototype.forEach=function(g,h){var l=this;this.g.forEach(function(m){return g.call(h,m,m,l)})};return c});(function(){function b(){return m?Promise.resolve(m):f?f:f=fetch("https://www.gstatic.com/bard-maui/resources/material-design-icon-names.804824289.json").then(function(a){if(!a.ok)throw Error("HTTP error! status: "+a.status+" fetching https://www.gstatic.com/bard-maui/resources/material-design-icon-names.804824289.json");return a.json()}).then(function(a){if(!Array.isArray(a))throw new TypeError("Fetched icon names from https://www.gstatic.com/bard-maui/resources/material-design-icon-names.804824289.json is not an array.");
-return m=a}).catch(function(a){console.error("IconChecker: Failed to load valid icon names from https://www.gstatic.com/bard-maui/resources/material-design-icon-names.804824289.json.",a);f=null;throw a;})}function c(a){var d,e,k,p;return I(new H(new B(function(n){switch(n.h){case 1:d=(a.textContent||"").trim();if(!d||a.classList.contains("js-replaced-missing-icon")&&d==="radio_button_unchecked")return n.return();e=window.getComputedStyle(a);if(e.display==="none"||e.visibility==="hidden")return n.return();
-n.l=2;var r=b();n.h=4;return{value:r};case 4:k=n.u;n.h=3;n.l=0;break;case 2:return n.l=0,n.i=null,console.warn('IconChecker: Skipping check for icon "'+d+'" as valid names could not be loaded.'),n.return();case 3:(p=k.includes(d))?a.classList.contains("js-replaced-missing-icon")&&a.classList.remove("js-replaced-missing-icon"):d==="radio_button_unchecked"&&a.classList.contains("js-replaced-missing-icon")||(a.textContent="radio_button_unchecked",a.classList.add("js-replaced-missing-icon")),n.h=0}})))}
-function g(a){a=a===void 0?document.body:a;a.querySelectorAll(l).forEach(function(d){c(d)})}function h(){b().catch(function(){});document.fonts.ready.then(function(){requestAnimationFrame(function(){g(document.body);(new MutationObserver(function(a){var d=new Set;a=t(a);for(var e=a.next();!e.done;e=a.next())if(e=e.value,e.type==="childList")e.addedNodes.forEach(function(p){p.nodeType===Node.ELEMENT_NODE&&(p.matches(l)&&d.add(p),p.querySelectorAll(l).forEach(function(n){d.add(n)}))});else if(e.type===
-"attributes"&&e.attributeName==="class"){var k=e.target;e.target.nodeType===Node.ELEMENT_NODE&&k.matches(l)&&d.add(k)}else e.type==="characterData"&&e.target.parentNode&&(e=e.target.parentNode,e.nodeType===Node.ELEMENT_NODE&&e.matches(l)&&d.add(e));d.size>0&&setTimeout(function(){d.forEach(function(p){c(p)})},500)})).observe(document.body,{childList:!0,subtree:!0,attributes:!0,attributeFilter:["class"],characterData:!0})})}).catch(function(a){console.error("IconChecker: Font loading error. Scanning icons anyway.",
-a);requestAnimationFrame(function(){g(document.body)})})}var l=["material-icons","material-symbols-outlined","material-symbols-rounded","material-symbols-sharp"].map(function(a){return"."+a}).join(","),m=null,f=null;document.readyState==="loading"?document.addEventListener("DOMContentLoaded",function(){h()}):h()})();}).call(this);
-
-</script>
-
     <meta charset="utf-8">
     <meta content="width=device-width, initial-scale=1.0" name="viewport">
     <title>封面故事：300378漲停背後的薪酬革命 - 商業周刊</title>
@@ -43,7 +7,13 @@ a);requestAnimationFrame(function(){g(document.body)})})}var l=["material-icons"
     <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
     <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700;900&amp;family=Noto+Serif+TC:wght@300;400;600;700;900&amp;family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&amp;display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800;900&amp;family=JetBrains+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
     
+    <!-- Three.js & GSAP for CXO Dashboard -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+
     <style>
         body {
             font-family: 'Noto Sans TC', sans-serif;
@@ -95,6 +65,19 @@ a);requestAnimationFrame(function(){g(document.body)})})}var l=["material-icons"
         .article-modal.active {
             transform: translateY(0);
         }
+        /* CXO Dashboard Specific Modal Styles */
+        .article-modal.cxo-mode {
+            background: #000;
+            color: white;
+        }
+        .article-modal.cxo-mode .sticky {
+            background: rgba(0,0,0,0.8);
+            border-bottom-color: rgba(255,255,255,0.1);
+        }
+        .article-modal.cxo-mode .material-symbols-outlined {
+            color: #9ca3af;
+        }
+        
         .drop-cap::first-letter {
             float: left;
             font-size: 4.5rem;
@@ -267,7 +250,7 @@ a);requestAnimationFrame(function(){g(document.body)})})}var l=["material-icons"
             to { stroke-dashoffset: -1000; }
         }
         
-        /* Tree Tooltip */
+        /* Tooltip for tree */
         .tree-tooltip {
             position: absolute;
             bottom: 100%;
@@ -314,7 +297,7 @@ a);requestAnimationFrame(function(){g(document.body)})})}var l=["material-icons"
         /* Tai He Strategy Diagram Styles */
         .strategy-path-container {
             position: relative;
-            padding: 40px 0;
+            padding: 20px 0;
             overflow: hidden;
         }
         .strategy-step {
@@ -324,7 +307,7 @@ a);requestAnimationFrame(function(){g(document.body)})})}var l=["material-icons"
             z-index: 10;
         }
         .strategy-step:hover {
-            transform: translateY(-10px);
+            transform: translateY(-5px);
         }
         .strategy-step.active .step-box {
             background: linear-gradient(135deg, #2563eb, #1e40af);
@@ -335,7 +318,7 @@ a);requestAnimationFrame(function(){g(document.body)})})}var l=["material-icons"
             background: linear-gradient(135deg, #1f2937, #111827);
             border: 2px solid #374151;
             border-radius: 12px;
-            padding: 20px;
+            padding: 16px;
             height: 100%;
             transition: all 0.3s ease;
             color: white;
@@ -344,71 +327,337 @@ a);requestAnimationFrame(function(){g(document.body)})})}var l=["material-icons"
             align-items: center;
             text-align: center;
         }
-        .step-number {
-            background: #3b82f6;
-            color: white;
-            width: 30px;
-            height: 30px;
+        
+        /* --- UPDATED: ECOSYSTEM DIAGRAM STYLES (Based on Uploaded Image) --- */
+        .eco-diagram-container {
+            position: relative;
+            width: 100%;
+            min-height: 550px; /* Increased height */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: visible;
+            padding: 40px 0;
+        }
+        
+        /* Central Sphere - Replicating the Blue Gradient Circle */
+        .eco-core {
+            position: relative;
+            width: 320px;
+            height: 320px;
             border-radius: 50%;
+            background: radial-gradient(circle at 50% 30%, #60a5fa, #2563eb 60%, #1e3a8a 100%);
+            box-shadow: 0 0 50px rgba(59, 130, 246, 0.4), inset 0 0 20px rgba(255,255,255,0.2);
+            z-index: 20;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            align-items: center;
+            color: white;
+            overflow: hidden;
+            border: 1px solid rgba(255,255,255,0.3);
+            padding: 20px 0;
+        }
+        
+        /* Inner Horizontal Dividers */
+        .eco-core-divider {
+            width: 100%;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.8), transparent);
+            position: relative;
+        }
+        /* Triangle Indicators */
+        .eco-core-divider::after {
+            content: '';
+            position: absolute;
+            top: -6px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 0; 
+            height: 0; 
+            border-left: 6px solid transparent;
+            border-right: 6px solid transparent;
+            border-bottom: 8px solid #fbbf24; /* Yellow arrow */
+        }
+
+        .eco-core-section {
+            flex: 1;
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            text-align: center;
+            position: relative;
+            transition: background 0.3s;
+        }
+        .eco-core-section:hover {
+            background: rgba(255,255,255,0.1);
+        }
+        
+        /* Base (Data Foundation) */
+        .eco-base {
+            position: absolute;
+            bottom: 20px;
+            width: 240px;
+            height: 30px;
+            background: linear-gradient(90deg, #0ea5e9, #3b82f6);
+            border-radius: 50%;
+            box-shadow: 0 0 20px rgba(14, 165, 233, 0.6);
+            z-index: 15;
             display: flex;
             align-items: center;
             justify-content: center;
             font-weight: bold;
-            margin-bottom: 10px;
-            border: 2px solid white;
+            font-size: 14px;
+            color: white;
+            transform: perspective(600px) rotateX(60deg);
+            border: 2px solid #bae6fd;
         }
-        .arrow-connector {
+        
+        /* Wings (Pills) */
+        .eco-wing {
             position: absolute;
             top: 50%;
-            right: -30px;
-            width: 60px;
-            height: 4px;
-            background: #4b5563;
-            z-index: 1;
             transform: translateY(-50%);
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            z-index: 10;
         }
-        .arrow-connector::after {
-            content: '';
+        .eco-wing.left { 
+            right: 50%; 
+            margin-right: 180px; 
+            align-items: flex-end; 
+        }
+        .eco-wing.right { 
+            left: 50%; 
+            margin-left: 180px; 
+            align-items: flex-start; 
+        }
+        
+        /* The Pill Bubbles */
+        .eco-pill {
+            padding: 10px 20px;
+            border-radius: 999px;
+            font-size: 13px;
+            font-weight: bold;
+            color: white;
+            background: rgba(17, 24, 39, 0.6);
+            backdrop-filter: blur(8px);
+            border: 2px solid;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+            transition: all 0.3s;
+            cursor: pointer;
+            white-space: nowrap;
+            position: relative;
+        }
+        .eco-pill:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 20px currentColor;
+        }
+        
+        /* Left Wing Colors (Cyan/Blue) */
+        .eco-pill.demand { border-color: #06b6d4; color: #a5f3fc; } /* Cyan */
+        .eco-pill.demand:hover { background: rgba(6, 182, 212, 0.2); }
+        
+        /* Right Wing Colors (Blue/Indigo) */
+        .eco-pill.marketing { border-color: #6366f1; color: #e0e7ff; } /* Indigo */
+        .eco-pill.marketing:hover { background: rgba(99, 102, 241, 0.2); }
+
+        /* Top Arc (Accelerator) */
+        .eco-arc-container {
             position: absolute;
-            right: -10px;
-            top: -8px;
-            border-width: 10px 0 10px 15px;
-            border-style: solid;
-            border-color: transparent transparent transparent #4b5563;
+            top: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 600px;
+            height: 120px;
+            overflow: hidden;
+            z-index: 5;
         }
-        .strategy-step.active + .arrow-connector,
-        .strategy-step.active + .arrow-connector::after {
-            background: #3b82f6;
-            border-color: transparent transparent transparent #3b82f6;
-            animation: pulse-line 1.5s infinite;
+        .eco-arc-dashed {
+            width: 100%;
+            height: 200%;
+            border: 2px dashed #4ade80; /* Green */
+            border-radius: 50%;
+            position: absolute;
+            top: 0;
+            left: 0;
+            box-sizing: border-box;
         }
-        @keyframes pulse-line {
-            0% { opacity: 0.5; }
-            50% { opacity: 1; }
-            100% { opacity: 0.5; }
+        .eco-arc-label {
+            position: absolute;
+            top: 15px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: rgba(22, 163, 74, 0.2);
+            color: #4ade80;
+            padding: 6px 16px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: bold;
+            border: 1px solid #4ade80;
+            white-space: nowrap;
+            box-shadow: 0 0 15px rgba(74, 222, 128, 0.2);
         }
+
+        /* Rocket Icon */
+        .eco-rocket {
+            position: absolute;
+            bottom: 80px;
+            left: 50%;
+            margin-left: -240px; /* Adjust based on layout */
+            color: #22d3ee;
+            font-size: 32px;
+            transform: rotate(45deg);
+            opacity: 0.8;
+            animation: floatRocket 3s infinite ease-in-out;
+        }
+        @keyframes floatRocket {
+            0%, 100% { transform: rotate(45deg) translateY(0); }
+            50% { transform: rotate(45deg) translateY(-10px); }
+        }
+
+        /* Highlight States for Interactivity */
+        .highlight-stage-1 .eco-pill.demand { filter: brightness(1.3); box-shadow: 0 0 15px #06b6d4; }
+        .highlight-stage-1 .eco-core-section:nth-child(1) { background: rgba(255,255,255,0.2); } /* Top Agent */
         
-        /* Level Cards Animation */
-        .level-card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        .highlight-stage-2 .eco-pill.marketing { filter: brightness(1.3); box-shadow: 0 0 15px #6366f1; }
+        .highlight-stage-2 .eco-core-section:nth-child(3) { background: rgba(255,255,255,0.2); } /* Middle Partner */
+        .highlight-stage-2 .eco-arc-label { filter: brightness(1.3); box-shadow: 0 0 20px #4ade80; }
+
+        .highlight-stage-3 .eco-base { filter: brightness(1.3); box-shadow: 0 0 30px #3b82f6; }
+        .highlight-stage-3 .eco-core-section:nth-child(5) { background: rgba(255,255,255,0.2); } /* Bottom Space */
+
+        /* NEW: Growth Stage Animation (For Part 2.5) */
+        .growth-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+            height: 300px;
+            padding: 20px;
+            background: linear-gradient(to bottom, #f0f9ff, #ffffff);
+            border-radius: 12px;
+            position: relative;
         }
+        .growth-stage {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: flex-end;
+            position: relative;
+            transition: all 0.3s;
+            border-right: 2px dashed #cbd5e1;
+        }
+        .growth-stage:last-child { border-right: none; }
         
-        /* Part 2 Logic Diagram */
-        .logic-card {
+        .plant-icon {
+            font-size: 48px;
+            transition: all 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+        .growth-stage:hover .plant-icon { transform: scale(1.2); }
+        
+        .capital-cloud {
+            position: absolute;
+            top: 20px;
+            left: 0;
+            right: 0;
+            height: 60px;
+            background: rgba(59, 130, 246, 0.1);
+            border-radius: 30px;
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+            color: #2563eb;
+            font-weight: bold;
+            font-size: 12px;
+        }
+        .rain-drop {
+            color: #60a5fa;
+            animation: rain 2s infinite;
+        }
+        @keyframes rain {
+            0% { transform: translateY(0); opacity: 1; }
+            100% { transform: translateY(20px); opacity: 0; }
+        }
+
+        .money-flow-chart {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+        .flow-node {
+            background: white;
+            border: 2px solid #e5e7eb;
+            padding: 12px;
+            border-radius: 8px;
+            text-align: center;
+            font-weight: bold;
+            position: relative;
+        }
+        .flow-node.highlight {
+            background: #eff6ff;
+            border-color: #3b82f6;
+            color: #1e40af;
+        }
+        .flow-arrow {
+            font-size: 24px;
+            color: #9ca3af;
+            text-align: center;
+        }
+
+        /* --- CXO DASHBOARD SPECIFIC STYLES --- */
+        #cxo-canvas-container { position: fixed; top: 0; left: 0; width: 100%; height: 100%; z-index: -1; }
+        
+        /* Glassmorphism Panels for CXO */
+        .glass-panel {
+            background: rgba(10, 12, 18, 0.7);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.08); 
+            box-shadow: 0 8px 32px rgba(0,0,0,0.6);
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
             transition: all 0.3s ease;
         }
-        .logic-card:hover {
+        .glass-card:hover {
+            background: rgba(255, 255, 255, 0.08);
+            border-color: rgba(255, 255, 255, 0.2);
             transform: translateY(-5px);
         }
-        .logic-arrow {
-            animation: pulse-arrow 2s infinite;
+
+        /* Vision Cards for CXO */
+        .vision-card {
+            background: rgba(0, 0, 0, 0.6);
+            backdrop-filter: blur(15px);
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            cursor: pointer;
+            border: 1px solid rgba(255,255,255,0.1);
         }
-        @keyframes pulse-arrow {
-            0% { transform: scale(1); opacity: 0.8; }
-            50% { transform: scale(1.1); opacity: 1; }
-            100% { transform: scale(1); opacity: 0.8; }
+        .vision-card:hover { transform: translateY(-8px) scale(1.02); }
+        .card-yellow:hover { border-color: #FBBF24; box-shadow: 0 0 30px rgba(251, 191, 36, 0.3); }
+        .card-blue:hover { border-color: #3B82F6; box-shadow: 0 0 30px rgba(59, 130, 246, 0.3); }
+        .card-green:hover { border-color: #10B981; box-shadow: 0 0 30px rgba(16, 185, 129, 0.3); }
+        
+        .text-glow-yellow { text-shadow: 0 0 20px rgba(251, 191, 36, 0.6); }
+        .text-glow-blue { text-shadow: 0 0 20px rgba(59, 130, 246, 0.6); }
+        .text-glow-green { text-shadow: 0 0 20px rgba(16, 185, 129, 0.6); }
+
+        /* Scanline for CXO */
+        .scanline {
+            position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+            background: linear-gradient(to bottom, transparent 50%, rgba(0, 0, 0, 0.5) 51%);
+            background-size: 100% 4px;
+            pointer-events: none; z-index: 5; opacity: 0.15;
+            animation: scan 10s linear infinite;
         }
+        @keyframes scan { 0% { background-position: 0 0; } 100% { background-position: 0 100%; } }
 
         /* Hero Slideshow Animation */
         .hero-slideshow {
@@ -450,30 +699,38 @@ a);requestAnimationFrame(function(){g(document.body)})})}var l=["material-icons"
              background: linear-gradient(to right, rgba(17, 24, 39, 1) 0%, rgba(17, 24, 39, 0.8) 50%, rgba(17, 24, 39, 0.4) 100%);
         }
 
-        /* Metis Diagram Specific Styles */
-        .metis-disc {
-            border-radius: 50%;
-            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
-            border: 1px solid rgba(255,255,255,0.2);
-            transition: all 0.3s ease;
+        /* --- STYLES FOR CYCLE DIAGRAM (From Uploaded File) --- */
+        .bg-core { background-color: #3b82f6; } /* Blue-500 */
+        .bg-wing-left { background-color: #8b5cf6; } /* Violet-500 */
+        .bg-wing-right { background-color: #10b981; } /* Emerald-500 */
+        
+        .cycle-tab-btn {
+            transition: all 0.2s ease;
+            border-bottom: 2px solid transparent;
+            opacity: 0.7;
+            cursor: pointer;
         }
-        .metis-disc:hover {
-            transform: scale(1.05);
-            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
-            border-color: rgba(255,255,255,0.8);
-            z-index: 50 !important;
+        .cycle-tab-btn.active {
+            opacity: 1;
+            border-bottom-color: #3b82f6;
+            color: #1e293b;
+            font-weight: 700;
+            background-color: #f1f5f9;
         }
-        .metis-wing-card {
-            transition: transform 0.3s ease;
+        .cycle-tab-btn:hover {
+            opacity: 1;
+            background-color: #f1f5f9;
         }
-        .metis-wing-card:hover {
-            transform: translateX(5px);
+        .cycle-fade-in {
+            animation: cycleFadeIn 0.5s ease-out;
         }
-        .metis-wing-card-right:hover {
-            transform: translateX(-5px);
+        @keyframes cycleFadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
         }
+        .cycle-tree-line { background-color: #cbd5e1; } /* Slate-300 */
     </style>
-<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.container{width:100%}@media (min-width: 640px){.container{max-width:640px}}@media (min-width: 768px){.container{max-width:768px}}@media (min-width: 1024px){.container{max-width:1024px}}@media (min-width: 1280px){.container{max-width:1280px}}@media (min-width: 1536px){.container{max-width:1536px}}.pointer-events-none{pointer-events:none}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.sticky{position:sticky}.inset-0{inset:0px}.left-0{left:0px}.left-4{left:1rem}.right-0{right:0px}.right-10{right:2.5rem}.right-4{right:1rem}.top-0{top:0px}.top-10{top:2.5rem}.top-24{top:6rem}.top-4{top:1rem}.-right-4{right:-1rem}.bottom-0{bottom:0px}.left-1\/2{left:50%}.top-1\/2{top:50%}.-right-8{right:-2rem}.-top-3{top:-0.75rem}.bottom-2{bottom:0.5rem}.z-10{z-index:10}.z-20{z-index:20}.z-50{z-index:50}.z-\[105\]{z-index:105}.z-\[110\]{z-index:110}.z-30{z-index:30}.z-40{z-index:40}.-mx-4{margin-left:-1rem;margin-right:-1rem}.mx-2{margin-left:0.5rem;margin-right:0.5rem}.mx-4{margin-left:1rem;margin-right:1rem}.mx-auto{margin-left:auto;margin-right:auto}.my-10{margin-top:2.5rem;margin-bottom:2.5rem}.my-auto{margin-top:auto;margin-bottom:auto}.my-2{margin-top:0.5rem;margin-bottom:0.5rem}.my-8{margin-top:2rem;margin-bottom:2rem}.mb-1{margin-bottom:0.25rem}.mb-10{margin-bottom:2.5rem}.mb-12{margin-bottom:3rem}.mb-2{margin-bottom:0.5rem}.mb-3{margin-bottom:0.75rem}.mb-4{margin-bottom:1rem}.mb-6{margin-bottom:1.5rem}.mb-8{margin-bottom:2rem}.mt-12{margin-top:3rem}.mt-2{margin-top:0.5rem}.mt-20{margin-top:5rem}.mt-4{margin-top:1rem}.mt-6{margin-top:1.5rem}.mt-8{margin-top:2rem}.mt-auto{margin-top:auto}.mt-1{margin-top:0.25rem}.line-clamp-2{overflow:hidden;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2}.block{display:block}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.h-1{height:0.25rem}.h-10{height:2.5rem}.h-16{height:4rem}.h-2{height:0.5rem}.h-4{height:1rem}.h-48{height:12rem}.h-56{height:14rem}.h-6{height:1.5rem}.h-64{height:16rem}.h-\[90vh\]{height:90vh}.h-full{height:100%}.h-20{height:5rem}.h-0{height:0px}.h-12{height:3rem}.h-32{height:8rem}.h-40{height:10rem}.h-8{height:2rem}.h-0\.5{height:0.125rem}.h-24{height:6rem}.h-28{height:7rem}.h-36{height:9rem}.h-\[400px\]{height:400px}.min-h-\[1000px\]{min-height:1000px}.w-10{width:2.5rem}.w-16{width:4rem}.w-2{width:0.5rem}.w-20{width:5rem}.w-24{width:6rem}.w-3{width:0.75rem}.w-32{width:8rem}.w-full{width:100%}.w-px{width:1px}.w-0{width:0px}.w-3\/4{width:75%}.w-48{width:12rem}.w-56{width:14rem}.w-64{width:16rem}.w-72{width:18rem}.w-8{width:2rem}.max-w-3xl{max-width:48rem}.max-w-5xl{max-width:64rem}.max-w-none{max-width:none}.max-w-sm{max-width:24rem}.flex-1{flex:1 1 0%}.-translate-x-1\/2{--tw-translate-x:-50%;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.-translate-y-1\/2{--tw-translate-y:-50%;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.-rotate-3{--tw-rotate:-3deg;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.rotate-90{--tw-rotate:90deg;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.scale-105{--tw-scale-x:1.05;--tw-scale-y:1.05;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.scale-110{--tw-scale-x:1.1;--tw-scale-y:1.1;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.transform{transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}@keyframes bounce{0%, 100%{transform:translateY(-25%);animation-timing-function:cubic-bezier(0.8,0,1,1)}50%{transform:none;animation-timing-function:cubic-bezier(0,0,0.2,1)}}.animate-bounce{animation:bounce 1s infinite}@keyframes pulse{50%{opacity:.5}}.animate-pulse{animation:pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite}@keyframes spin{to{transform:rotate(360deg)}}.animate-\[spin_10s_linear_infinite\]{animation:spin 10s linear infinite}.cursor-pointer{cursor:pointer}.list-inside{list-style-position:inside}.list-disc{list-style-type:disc}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-center{align-items:center}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1{gap:0.25rem}.gap-2{gap:0.5rem}.gap-3{gap:0.75rem}.gap-4{gap:1rem}.gap-6{gap:1.5rem}.gap-8{gap:2rem}.-space-x-3 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(-0.75rem * var(--tw-space-x-reverse));margin-left:calc(-0.75rem * calc(1 - var(--tw-space-x-reverse)))}.space-y-12 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(3rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(3rem * var(--tw-space-y-reverse))}.space-y-2 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.5rem * var(--tw-space-y-reverse))}.space-y-3 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}.space-y-8 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(2rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(2rem * var(--tw-space-y-reverse))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.-space-y-12 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(-3rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(-3rem * var(--tw-space-y-reverse))}.overflow-hidden{overflow:hidden}.rounded{border-radius:0.25rem}.rounded-2xl{border-radius:1rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-sm{border-radius:0.125rem}.rounded-xl{border-radius:0.75rem}.rounded-3xl{border-radius:1.5rem}.rounded-b-lg{border-bottom-right-radius:0.5rem;border-bottom-left-radius:0.5rem}.rounded-r-xl{border-top-right-radius:0.75rem;border-bottom-right-radius:0.75rem}.rounded-t-lg{border-top-left-radius:0.5rem;border-top-right-radius:0.5rem}.rounded-l-2xl{border-top-left-radius:1rem;border-bottom-left-radius:1rem}.rounded-l-lg{border-top-left-radius:0.5rem;border-bottom-left-radius:0.5rem}.rounded-r-2xl{border-top-right-radius:1rem;border-bottom-right-radius:1rem}.rounded-r-lg{border-top-right-radius:0.5rem;border-bottom-right-radius:0.5rem}.rounded-bl-lg{border-bottom-left-radius:0.5rem}.border{border-width:1px}.border-2{border-width:2px}.border-b{border-bottom-width:1px}.border-b-2{border-bottom-width:2px}.border-b-4{border-bottom-width:4px}.border-l-4{border-left-width:4px}.border-l-8{border-left-width:8px}.border-t-4{border-top-width:4px}.border-t-8{border-top-width:8px}.border-t{border-top-width:1px}.border-b-8{border-bottom-width:8px}.border-dashed{border-style:dashed}.border-amber-600{--tw-border-opacity:1;border-color:rgb(217 119 6 / var(--tw-border-opacity, 1))}.border-black{--tw-border-opacity:1;border-color:rgb(0 0 0 / var(--tw-border-opacity, 1))}.border-blue-400{--tw-border-opacity:1;border-color:rgb(96 165 250 / var(--tw-border-opacity, 1))}.border-blue-600{--tw-border-opacity:1;border-color:rgb(37 99 235 / var(--tw-border-opacity, 1))}.border-blue-700{--tw-border-opacity:1;border-color:rgb(29 78 216 / var(--tw-border-opacity, 1))}.border-emerald-600{--tw-border-opacity:1;border-color:rgb(5 150 105 / var(--tw-border-opacity, 1))}.border-gray-100{--tw-border-opacity:1;border-color:rgb(243 244 246 / var(--tw-border-opacity, 1))}.border-gray-200{--tw-border-opacity:1;border-color:rgb(229 231 235 / var(--tw-border-opacity, 1))}.border-purple-600{--tw-border-opacity:1;border-color:rgb(147 51 234 / var(--tw-border-opacity, 1))}.border-red-100{--tw-border-opacity:1;border-color:rgb(254 226 226 / var(--tw-border-opacity, 1))}.border-slate-300{--tw-border-opacity:1;border-color:rgb(203 213 225 / var(--tw-border-opacity, 1))}.border-white{--tw-border-opacity:1;border-color:rgb(255 255 255 / var(--tw-border-opacity, 1))}.border-white\/20{border-color:rgb(255 255 255 / 0.2)}.border-yellow-400{--tw-border-opacity:1;border-color:rgb(250 204 21 / var(--tw-border-opacity, 1))}.border-red-500{--tw-border-opacity:1;border-color:rgb(239 68 68 / var(--tw-border-opacity, 1))}.border-amber-400{--tw-border-opacity:1;border-color:rgb(251 191 36 / var(--tw-border-opacity, 1))}.border-blue-100{--tw-border-opacity:1;border-color:rgb(219 234 254 / var(--tw-border-opacity, 1))}.border-blue-200{--tw-border-opacity:1;border-color:rgb(191 219 254 / var(--tw-border-opacity, 1))}.border-blue-500{--tw-border-opacity:1;border-color:rgb(59 130 246 / var(--tw-border-opacity, 1))}.border-purple-400{--tw-border-opacity:1;border-color:rgb(192 132 252 / var(--tw-border-opacity, 1))}.border-purple-500{--tw-border-opacity:1;border-color:rgb(168 85 247 / var(--tw-border-opacity, 1))}.border-red-200{--tw-border-opacity:1;border-color:rgb(254 202 202 / var(--tw-border-opacity, 1))}.border-green-400\/50{border-color:rgb(74 222 128 / 0.5)}.border-indigo-500{--tw-border-opacity:1;border-color:rgb(99 102 241 / var(--tw-border-opacity, 1))}.border-teal-500\/30{border-color:rgb(20 184 166 / 0.3)}.border-l-blue-600{--tw-border-opacity:1;border-left-color:rgb(37 99 235 / var(--tw-border-opacity, 1))}.border-b-transparent{border-bottom-color:transparent}.border-l-blue-400{--tw-border-opacity:1;border-left-color:rgb(96 165 250 / var(--tw-border-opacity, 1))}.border-t-transparent{border-top-color:transparent}.bg-amber-50{--tw-bg-opacity:1;background-color:rgb(255 251 235 / var(--tw-bg-opacity, 1))}.bg-black{--tw-bg-opacity:1;background-color:rgb(0 0 0 / var(--tw-bg-opacity, 1))}.bg-black\/80{background-color:rgb(0 0 0 / 0.8)}.bg-blue-400{--tw-bg-opacity:1;background-color:rgb(96 165 250 / var(--tw-bg-opacity, 1))}.bg-blue-50{--tw-bg-opacity:1;background-color:rgb(239 246 255 / var(--tw-bg-opacity, 1))}.bg-blue-500{--tw-bg-opacity:1;background-color:rgb(59 130 246 / var(--tw-bg-opacity, 1))}.bg-blue-600{--tw-bg-opacity:1;background-color:rgb(37 99 235 / var(--tw-bg-opacity, 1))}.bg-blue-600\/50{background-color:rgb(37 99 235 / 0.5)}.bg-blue-800{--tw-bg-opacity:1;background-color:rgb(30 64 175 / var(--tw-bg-opacity, 1))}.bg-blue-900{--tw-bg-opacity:1;background-color:rgb(30 58 138 / var(--tw-bg-opacity, 1))}.bg-cyan-300{--tw-bg-opacity:1;background-color:rgb(103 232 249 / var(--tw-bg-opacity, 1))}.bg-emerald-50{--tw-bg-opacity:1;background-color:rgb(236 253 245 / var(--tw-bg-opacity, 1))}.bg-emerald-500{--tw-bg-opacity:1;background-color:rgb(16 185 129 / var(--tw-bg-opacity, 1))}.bg-emerald-600\/90{background-color:rgb(5 150 105 / 0.9)}.bg-gray-200{--tw-bg-opacity:1;background-color:rgb(229 231 235 / var(--tw-bg-opacity, 1))}.bg-gray-300{--tw-bg-opacity:1;background-color:rgb(209 213 219 / var(--tw-bg-opacity, 1))}.bg-gray-50{--tw-bg-opacity:1;background-color:rgb(249 250 251 / var(--tw-bg-opacity, 1))}.bg-gray-900{--tw-bg-opacity:1;background-color:rgb(17 24 39 / var(--tw-bg-opacity, 1))}.bg-indigo-500{--tw-bg-opacity:1;background-color:rgb(99 102 241 / var(--tw-bg-opacity, 1))}.bg-indigo-500\/90{background-color:rgb(99 102 241 / 0.9)}.bg-purple-50{--tw-bg-opacity:1;background-color:rgb(250 245 255 / var(--tw-bg-opacity, 1))}.bg-red-100{--tw-bg-opacity:1;background-color:rgb(254 226 226 / var(--tw-bg-opacity, 1))}.bg-red-50{--tw-bg-opacity:1;background-color:rgb(254 242 242 / var(--tw-bg-opacity, 1))}.bg-slate-100{--tw-bg-opacity:1;background-color:rgb(241 245 249 / var(--tw-bg-opacity, 1))}.bg-transparent{background-color:transparent}.bg-violet-600{--tw-bg-opacity:1;background-color:rgb(124 58 237 / var(--tw-bg-opacity, 1))}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-white\/10{background-color:rgb(255 255 255 / 0.1)}.bg-white\/95{background-color:rgb(255 255 255 / 0.95)}.bg-yellow-100{--tw-bg-opacity:1;background-color:rgb(254 249 195 / var(--tw-bg-opacity, 1))}.bg-yellow-400{--tw-bg-opacity:1;background-color:rgb(250 204 21 / var(--tw-bg-opacity, 1))}.bg-yellow-50{--tw-bg-opacity:1;background-color:rgb(254 252 232 / var(--tw-bg-opacity, 1))}.bg-amber-100{--tw-bg-opacity:1;background-color:rgb(254 243 199 / var(--tw-bg-opacity, 1))}.bg-blue-100{--tw-bg-opacity:1;background-color:rgb(219 234 254 / var(--tw-bg-opacity, 1))}.bg-emerald-100{--tw-bg-opacity:1;background-color:rgb(209 250 229 / var(--tw-bg-opacity, 1))}.bg-gray-100{--tw-bg-opacity:1;background-color:rgb(243 244 246 / var(--tw-bg-opacity, 1))}.bg-blue-200{--tw-bg-opacity:1;background-color:rgb(191 219 254 / var(--tw-bg-opacity, 1))}.bg-blue-300{--tw-bg-opacity:1;background-color:rgb(147 197 253 / var(--tw-bg-opacity, 1))}.bg-purple-200{--tw-bg-opacity:1;background-color:rgb(233 213 255 / var(--tw-bg-opacity, 1))}.bg-red-600{--tw-bg-opacity:1;background-color:rgb(220 38 38 / var(--tw-bg-opacity, 1))}.bg-blue-700{--tw-bg-opacity:1;background-color:rgb(29 78 216 / var(--tw-bg-opacity, 1))}.bg-gray-800\/50{background-color:rgb(31 41 55 / 0.5)}.bg-indigo-50{--tw-bg-opacity:1;background-color:rgb(238 242 255 / var(--tw-bg-opacity, 1))}.bg-slate-900{--tw-bg-opacity:1;background-color:rgb(15 23 42 / var(--tw-bg-opacity, 1))}.bg-gradient-to-b{background-image:linear-gradient(to bottom, var(--tw-gradient-stops))}.bg-gradient-to-br{background-image:linear-gradient(to bottom right, var(--tw-gradient-stops))}.bg-gradient-to-r{background-image:linear-gradient(to right, var(--tw-gradient-stops))}.bg-gradient-to-l{background-image:linear-gradient(to left, var(--tw-gradient-stops))}.from-blue-900{--tw-gradient-from:#1e3a8a var(--tw-gradient-from-position);--tw-gradient-to:rgb(30 58 138 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-indigo-900{--tw-gradient-from:#312e81 var(--tw-gradient-from-position);--tw-gradient-to:rgb(49 46 129 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-slate-800{--tw-gradient-from:#1e293b var(--tw-gradient-from-position);--tw-gradient-to:rgb(30 41 59 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-yellow-300{--tw-gradient-from:#fde047 var(--tw-gradient-from-position);--tw-gradient-to:rgb(253 224 71 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-blue-50{--tw-gradient-from:#eff6ff var(--tw-gradient-from-position);--tw-gradient-to:rgb(239 246 255 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-blue-400{--tw-gradient-from:#60a5fa var(--tw-gradient-from-position);--tw-gradient-to:rgb(96 165 250 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-blue-600{--tw-gradient-from:#2563eb var(--tw-gradient-from-position);--tw-gradient-to:rgb(37 99 235 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-blue-700{--tw-gradient-from:#1d4ed8 var(--tw-gradient-from-position);--tw-gradient-to:rgb(29 78 216 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-blue-800{--tw-gradient-from:#1e40af var(--tw-gradient-from-position);--tw-gradient-to:rgb(30 64 175 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-cyan-200{--tw-gradient-from:#a5f3fc var(--tw-gradient-from-position);--tw-gradient-to:rgb(165 243 252 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-cyan-500{--tw-gradient-from:#06b6d4 var(--tw-gradient-from-position);--tw-gradient-to:rgb(6 182 212 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-indigo-300{--tw-gradient-from:#a5b4fc var(--tw-gradient-from-position);--tw-gradient-to:rgb(165 180 252 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-slate-900{--tw-gradient-from:#0f172a var(--tw-gradient-from-position);--tw-gradient-to:rgb(15 23 42 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-teal-500{--tw-gradient-from:#14b8a6 var(--tw-gradient-from-position);--tw-gradient-to:rgb(20 184 166 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-teal-600{--tw-gradient-from:#0d9488 var(--tw-gradient-from-position);--tw-gradient-to:rgb(13 148 136 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-teal-700{--tw-gradient-from:#0f766e var(--tw-gradient-from-position);--tw-gradient-to:rgb(15 118 110 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.via-red-400{--tw-gradient-to:rgb(248 113 113 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), #f87171 var(--tw-gradient-via-position), var(--tw-gradient-to)}.via-indigo-950{--tw-gradient-to:rgb(30 27 75 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), #1e1b4b var(--tw-gradient-via-position), var(--tw-gradient-to)}.to-black{--tw-gradient-to:#000 var(--tw-gradient-to-position)}.to-blue-800{--tw-gradient-to:#1e40af var(--tw-gradient-to-position)}.to-pink-500{--tw-gradient-to:#ec4899 var(--tw-gradient-to-position)}.to-slate-900{--tw-gradient-to:#0f172a var(--tw-gradient-to-position)}.to-white{--tw-gradient-to:#fff var(--tw-gradient-to-position)}.to-blue-500{--tw-gradient-to:#3b82f6 var(--tw-gradient-to-position)}.to-blue-600{--tw-gradient-to:#2563eb var(--tw-gradient-to-position)}.to-blue-700{--tw-gradient-to:#1d4ed8 var(--tw-gradient-to-position)}.to-cyan-400{--tw-gradient-to:#22d3ee var(--tw-gradient-to-position)}.to-cyan-700{--tw-gradient-to:#0e7490 var(--tw-gradient-to-position)}.to-indigo-500{--tw-gradient-to:#6366f1 var(--tw-gradient-to-position)}.to-teal-400{--tw-gradient-to:#2dd4bf var(--tw-gradient-to-position)}.to-teal-500{--tw-gradient-to:#14b8a6 var(--tw-gradient-to-position)}.to-teal-600{--tw-gradient-to:#0d9488 var(--tw-gradient-to-position)}.bg-clip-text{-webkit-background-clip:text;background-clip:text}.object-cover{object-fit:cover}.p-10{padding:2.5rem}.p-16{padding:4rem}.p-2{padding:0.5rem}.p-4{padding:1rem}.p-6{padding:1.5rem}.p-8{padding:2rem}.px-12{padding-left:3rem;padding-right:3rem}.px-2{padding-left:0.5rem;padding-right:0.5rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-4{padding-left:1rem;padding-right:1rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.py-0\.5{padding-top:0.125rem;padding-bottom:0.125rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-12{padding-top:3rem;padding-bottom:3rem}.py-16{padding-top:4rem;padding-bottom:4rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.py-4{padding-top:1rem;padding-bottom:1rem}.pb-1{padding-bottom:0.25rem}.pb-12{padding-bottom:3rem}.pb-2{padding-bottom:0.5rem}.pb-20{padding-bottom:5rem}.pb-32{padding-bottom:8rem}.pl-8{padding-left:2rem}.pr-0{padding-right:0px}.pb-6{padding-bottom:1.5rem}.pl-4{padding-left:1rem}.pt-4{padding-top:1rem}.pb-24{padding-bottom:6rem}.pt-8{padding-top:2rem}.pl-6{padding-left:1.5rem}.pt-10{padding-top:2.5rem}.pt-12{padding-top:3rem}.text-left{text-align:left}.text-center{text-align:center}.text-right{text-align:right}.font-mono{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace}.font-serif{font-family:ui-serif, Georgia, Cambria, "Times New Roman", Times, serif}.text-2xl{font-size:1.5rem;line-height:2rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-4xl{font-size:2.25rem;line-height:2.5rem}.text-5xl{font-size:3rem;line-height:1}.text-9xl{font-size:8rem;line-height:1}.text-\[10px\]{font-size:10px}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-black{font-weight:900}.font-bold{font-weight:700}.font-light{font-weight:300}.font-medium{font-weight:500}.uppercase{text-transform:uppercase}.italic{font-style:italic}.leading-none{line-height:1}.leading-normal{line-height:1.5}.leading-relaxed{line-height:1.625}.leading-tight{line-height:1.25}.tracking-tighter{letter-spacing:-0.05em}.tracking-wider{letter-spacing:0.05em}.tracking-widest{letter-spacing:0.1em}.text-amber-600{--tw-text-opacity:1;color:rgb(217 119 6 / var(--tw-text-opacity, 1))}.text-black{--tw-text-opacity:1;color:rgb(0 0 0 / var(--tw-text-opacity, 1))}.text-blue-100{--tw-text-opacity:1;color:rgb(219 234 254 / var(--tw-text-opacity, 1))}.text-blue-200{--tw-text-opacity:1;color:rgb(191 219 254 / var(--tw-text-opacity, 1))}.text-blue-300{--tw-text-opacity:1;color:rgb(147 197 253 / var(--tw-text-opacity, 1))}.text-blue-600{--tw-text-opacity:1;color:rgb(37 99 235 / var(--tw-text-opacity, 1))}.text-emerald-600{--tw-text-opacity:1;color:rgb(5 150 105 / var(--tw-text-opacity, 1))}.text-gray-100{--tw-text-opacity:1;color:rgb(243 244 246 / var(--tw-text-opacity, 1))}.text-gray-400{--tw-text-opacity:1;color:rgb(156 163 175 / var(--tw-text-opacity, 1))}.text-gray-500{--tw-text-opacity:1;color:rgb(107 114 128 / var(--tw-text-opacity, 1))}.text-gray-600{--tw-text-opacity:1;color:rgb(75 85 99 / var(--tw-text-opacity, 1))}.text-gray-800{--tw-text-opacity:1;color:rgb(31 41 55 / var(--tw-text-opacity, 1))}.text-gray-900{--tw-text-opacity:1;color:rgb(17 24 39 / var(--tw-text-opacity, 1))}.text-indigo-600{--tw-text-opacity:1;color:rgb(79 70 229 / var(--tw-text-opacity, 1))}.text-purple-600{--tw-text-opacity:1;color:rgb(147 51 234 / var(--tw-text-opacity, 1))}.text-red-400{--tw-text-opacity:1;color:rgb(248 113 113 / var(--tw-text-opacity, 1))}.text-red-600{--tw-text-opacity:1;color:rgb(220 38 38 / var(--tw-text-opacity, 1))}.text-red-800{--tw-text-opacity:1;color:rgb(153 27 27 / var(--tw-text-opacity, 1))}.text-red-900\/80{color:rgb(127 29 29 / 0.8)}.text-slate-500{--tw-text-opacity:1;color:rgb(100 116 139 / var(--tw-text-opacity, 1))}.text-slate-600{--tw-text-opacity:1;color:rgb(71 85 105 / var(--tw-text-opacity, 1))}.text-slate-800{--tw-text-opacity:1;color:rgb(30 41 59 / var(--tw-text-opacity, 1))}.text-slate-900{--tw-text-opacity:1;color:rgb(15 23 42 / var(--tw-text-opacity, 1))}.text-transparent{color:transparent}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-yellow-400{--tw-text-opacity:1;color:rgb(250 204 21 / var(--tw-text-opacity, 1))}.text-yellow-800{--tw-text-opacity:1;color:rgb(133 77 14 / var(--tw-text-opacity, 1))}.text-red-900{--tw-text-opacity:1;color:rgb(127 29 29 / var(--tw-text-opacity, 1))}.text-amber-700{--tw-text-opacity:1;color:rgb(180 83 9 / var(--tw-text-opacity, 1))}.text-amber-900{--tw-text-opacity:1;color:rgb(120 53 15 / var(--tw-text-opacity, 1))}.text-blue-500{--tw-text-opacity:1;color:rgb(59 130 246 / var(--tw-text-opacity, 1))}.text-blue-700{--tw-text-opacity:1;color:rgb(29 78 216 / var(--tw-text-opacity, 1))}.text-blue-800{--tw-text-opacity:1;color:rgb(30 64 175 / var(--tw-text-opacity, 1))}.text-blue-900{--tw-text-opacity:1;color:rgb(30 58 138 / var(--tw-text-opacity, 1))}.text-emerald-700{--tw-text-opacity:1;color:rgb(4 120 87 / var(--tw-text-opacity, 1))}.text-emerald-900{--tw-text-opacity:1;color:rgb(6 78 59 / var(--tw-text-opacity, 1))}.text-gray-700{--tw-text-opacity:1;color:rgb(55 65 81 / var(--tw-text-opacity, 1))}.text-red-500{--tw-text-opacity:1;color:rgb(239 68 68 / var(--tw-text-opacity, 1))}.text-green-600{--tw-text-opacity:1;color:rgb(22 163 74 / var(--tw-text-opacity, 1))}.text-purple-900{--tw-text-opacity:1;color:rgb(88 28 135 / var(--tw-text-opacity, 1))}.text-yellow-600{--tw-text-opacity:1;color:rgb(202 138 4 / var(--tw-text-opacity, 1))}.text-cyan-800{--tw-text-opacity:1;color:rgb(21 94 117 / var(--tw-text-opacity, 1))}.text-cyan-900{--tw-text-opacity:1;color:rgb(22 78 99 / var(--tw-text-opacity, 1))}.text-green-400{--tw-text-opacity:1;color:rgb(74 222 128 / var(--tw-text-opacity, 1))}.text-indigo-100{--tw-text-opacity:1;color:rgb(224 231 255 / var(--tw-text-opacity, 1))}.text-indigo-900{--tw-text-opacity:1;color:rgb(49 46 129 / var(--tw-text-opacity, 1))}.text-teal-100{--tw-text-opacity:1;color:rgb(204 251 241 / var(--tw-text-opacity, 1))}.text-teal-400{--tw-text-opacity:1;color:rgb(45 212 191 / var(--tw-text-opacity, 1))}.text-teal-50{--tw-text-opacity:1;color:rgb(240 253 250 / var(--tw-text-opacity, 1))}.underline{-webkit-text-decoration-line:underline;text-decoration-line:underline}.underline-offset-4{text-underline-offset:4px}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.opacity-10{opacity:0.1}.opacity-60{opacity:0.6}.opacity-70{opacity:0.7}.opacity-80{opacity:0.8}.opacity-50{opacity:0.5}.opacity-0{opacity:0}.opacity-30{opacity:0.3}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgb(0 0 0 / 0.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-md{--tw-shadow:0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-xl{--tw-shadow:0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-\[0_0_15px_rgba\(74\2c 222\2c 128\2c 0\.3\)\]{--tw-shadow:0 0 15px rgba(74,222,128,0.3);--tw-shadow-colored:0 0 15px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-yellow-400\/50{--tw-shadow-color:rgb(250 204 21 / 0.5);--tw-shadow:var(--tw-shadow-colored)}.drop-shadow-2xl{--tw-drop-shadow:drop-shadow(0 25px 25px rgb(0 0 0 / 0.15));filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.drop-shadow-md{--tw-drop-shadow:drop-shadow(0 4px 3px rgb(0 0 0 / 0.07)) drop-shadow(0 2px 2px rgb(0 0 0 / 0.06));filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.grayscale{--tw-grayscale:grayscale(100%);filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.backdrop-blur{--tw-backdrop-blur:blur(8px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.backdrop-blur-sm{--tw-backdrop-blur:blur(4px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition{transition-property:color, background-color, border-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-transform{transition-property:transform;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-100{transition-duration:100ms}.duration-500{transition-duration:500ms}.duration-700{transition-duration:700ms}.hover\:-translate-y-1:hover{--tw-translate-y:-0.25rem;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.hover\:-translate-x-2:hover{--tw-translate-x:-0.5rem;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.hover\:translate-x-2:hover{--tw-translate-x:0.5rem;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.hover\:scale-110:hover{--tw-scale-x:1.1;--tw-scale-y:1.1;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.hover\:border-white:hover{--tw-border-opacity:1;border-color:rgb(255 255 255 / var(--tw-border-opacity, 1))}.hover\:bg-blue-500:hover{--tw-bg-opacity:1;background-color:rgb(59 130 246 / var(--tw-bg-opacity, 1))}.hover\:bg-gray-100:hover{--tw-bg-opacity:1;background-color:rgb(243 244 246 / var(--tw-bg-opacity, 1))}.hover\:bg-red-600:hover{--tw-bg-opacity:1;background-color:rgb(220 38 38 / var(--tw-bg-opacity, 1))}.hover\:bg-white\/10:hover{background-color:rgb(255 255 255 / 0.1)}.hover\:bg-white\/20:hover{background-color:rgb(255 255 255 / 0.2)}.hover\:bg-red-100:hover{--tw-bg-opacity:1;background-color:rgb(254 226 226 / var(--tw-bg-opacity, 1))}.hover\:bg-red-50:hover{--tw-bg-opacity:1;background-color:rgb(254 242 242 / var(--tw-bg-opacity, 1))}.hover\:text-blue-800:hover{--tw-text-opacity:1;color:rgb(30 64 175 / var(--tw-text-opacity, 1))}.hover\:text-gray-900:hover{--tw-text-opacity:1;color:rgb(17 24 39 / var(--tw-text-opacity, 1))}.hover\:text-slate-800:hover{--tw-text-opacity:1;color:rgb(30 41 59 / var(--tw-text-opacity, 1))}.hover\:text-white:hover{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.hover\:shadow-2xl:hover{--tw-shadow:0 25px 50px -12px rgb(0 0 0 / 0.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.hover\:shadow-lg:hover{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.group\/btn:hover .group-hover\/btn\:translate-x-1{--tw-translate-x:0.25rem;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.group:hover .group-hover\:translate-x-1{--tw-translate-x:0.25rem;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.group:hover .group-hover\:translate-x-2{--tw-translate-x:0.5rem;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.group:hover .group-hover\:rotate-0{--tw-rotate:0deg;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.group:hover .group-hover\:scale-110{--tw-scale-x:1.1;--tw-scale-y:1.1;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.group:hover .group-hover\:bg-gray-200{--tw-bg-opacity:1;background-color:rgb(229 231 235 / var(--tw-bg-opacity, 1))}.group:hover .group-hover\:text-blue-600{--tw-text-opacity:1;color:rgb(37 99 235 / var(--tw-text-opacity, 1))}.group:hover .group-hover\:text-indigo-600{--tw-text-opacity:1;color:rgb(79 70 229 / var(--tw-text-opacity, 1))}.group:hover .group-hover\:text-purple-600{--tw-text-opacity:1;color:rgb(147 51 234 / var(--tw-text-opacity, 1))}.group:hover .group-hover\:opacity-100{opacity:1}@media (min-width: 768px){.md\:col-span-2{grid-column:span 2 / span 2}.md\:block{display:block}.md\:flex{display:flex}.md\:hidden{display:none}.md\:h-auto{height:auto}.md\:w-1\/2{width:50%}.md\:w-1\/3{width:33.333333%}.md\:w-2\/3{width:66.666667%}.md\:w-5\/12{width:41.666667%}.md\:w-7\/12{width:58.333333%}.md\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.md\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.md\:flex-row{flex-direction:row}.md\:p-10{padding:2.5rem}.md\:p-16{padding:4rem}.md\:p-12{padding:3rem}.md\:text-left{text-align:left}.md\:text-2xl{font-size:1.5rem;line-height:2rem}.md\:text-3xl{font-size:1.875rem;line-height:2.25rem}.md\:text-5xl{font-size:3rem;line-height:1}.md\:text-7xl{font-size:4.5rem;line-height:1}}@media (min-width: 1024px){.lg\:col-span-3{grid-column:span 3 / span 3}.lg\:col-span-6{grid-column:span 6 / span 6}.lg\:mt-0{margin-top:0px}.lg\:block{display:block}.lg\:w-3\/12{width:25%}.lg\:w-3\/5{width:60%}.lg\:w-9\/12{width:75%}.lg\:grid-cols-12{grid-template-columns:repeat(12, minmax(0, 1fr))}.lg\:pr-12{padding-right:3rem}}@media print{.print\:shadow-none{--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}}</style></head>
+<link type="text/css" href="https://fonts.googleapis.com/css2?family=Google+Symbols:opsz,wght,FILL,GRAD,ROND@24,400,0,0,50&amp;icon_names=link" rel="stylesheet"></head>
 <body class="antialiased" id="main-body" style="">
 
 <!-- Navigation -->
@@ -503,7 +760,7 @@ a);requestAnimationFrame(function(){g(document.body)})})}var l=["material-icons"
             </button>
             <div class="h-4 w-px bg-gray-300 my-auto"></div>
             <button onclick="downloadPage()" class="text-gray-600 hover:text-bw-red flex items-center gap-1 transition">
-                <span class="material-symbols-outlined text-sm">download</span> 另存檔案 (下載)
+                <span class="material-symbols-outlined text-sm">download</span> 下載本頁
             </button>
         </div>
     </div>
@@ -513,10 +770,12 @@ a);requestAnimationFrame(function(){g(document.body)})})}var l=["material-icons"
 <header class="relative bg-gray-900 text-white overflow-hidden group h-[90vh] flex items-center">
     <!-- Slideshow Container -->
     <div class="hero-slideshow">
+        <!-- Image 1: The Withered State (Start) -->
         <img src="https://i.postimg.cc/x1tTD5nq/image1.png" alt="Withered Ecosystem Idea">
+        <!-- Image 2: The Revival (Transformation) -->
         <img src="https://i.postimg.cc/hj7Smqx8/image5.png" alt="Hands Holding Thriving Ecosystem">
     </div>
-         
+          
     <!-- Dark Overlay for Text Readability -->
     <div class="absolute inset-0 hero-overlay z-10"></div>
     
@@ -526,11 +785,11 @@ a);requestAnimationFrame(function(){g(document.body)})})}var l=["material-icons"
                 <span class="material-symbols-outlined text-sm">school</span> Harvard Case Study
             </div>
             <h1 class="font-serif font-black text-5xl md:text-7xl leading-tight mb-8 text-white drop-shadow-2xl">
-                從枯木到黃金樹的<br>
-                <span class="text-transparent bg-clip-text bg-gradient-to-r from-yellow-300 via-red-400 to-pink-500 text-glow">一場始於根系的革命</span>
+                枯樹與新芽的<br>
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-yellow-300 via-red-400 to-pink-500 text-glow">螺旋共生革命</span>
             </h1>
             <p class="text-xl md:text-2xl text-gray-100 font-light mb-12 leading-relaxed border-l-8 border-yellow-400 pl-8 drop-shadow-md font-serif italic">
-                鼎捷如何從內部瓦解的邊緣，透過一場「共生」實驗，不僅讓老幹抽出新芽，更長成一片無法撼動的森林。
+                「曾是資源枯竭的孤島，如今是眾手托起的生態森林。看鼎捷如何用一場『三薪制』的土壤革命，讓老樹與新芽在2.2億的壓力縫隙中，螺旋共生，向陽而立。」
             </p>
             <div class="flex flex-wrap gap-6">
                 <button onclick="openArticle('article-1')" class="bg-bw-red hover:bg-red-600 text-white font-bold py-4 px-12 rounded shadow-xl hover:shadow-2xl transition transform hover:-translate-y-1 flex items-center gap-3 text-lg">
@@ -561,7 +820,7 @@ a);requestAnimationFrame(function(){g(document.body)})})}var l=["material-icons"
                 <article onclick="openArticle('article-1')" class="cursor-pointer bg-white rounded-2xl shadow-sm hover:shadow-2xl transition duration-500 mb-10 overflow-hidden group border border-gray-100">
                     <div class="md:flex">
                         <div class="md:w-5/12 relative overflow-hidden h-64 md:h-auto">
-                            <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&amp;fit=crop&amp;w=800&amp;q=80" class="w-full h-full object-cover transition duration-700 group-hover:scale-110" alt="Lonely Salesman">
+                            <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80" class="w-full h-full object-cover transition duration-700 group-hover:scale-110" alt="Lonely Salesman">
                             <div class="absolute top-4 left-4 bg-black/80 backdrop-blur text-white text-xs font-bold px-3 py-1 uppercase tracking-wider rounded-sm">Part 1 現場直擊</div>
                         </div>
                         <div class="md:w-7/12 p-8 md:p-10 flex flex-col justify-center">
@@ -594,14 +853,36 @@ a);requestAnimationFrame(function(){g(document.body)})})}var l=["material-icons"
                         </p>
                         <div class="flex items-center gap-6 mt-6">
                             <div class="flex -space-x-3">
-                                <div class="w-10 h-10 rounded-full border-2 border-white overflow-hidden"><img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&amp;fit=crop&amp;w=200&amp;q=80" class="w-full h-full object-cover grayscale" alt="Zhang"></div>
-                                <div class="w-10 h-10 rounded-full border-2 border-white overflow-hidden"><img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&amp;fit=crop&amp;w=200&amp;q=80" class="w-full h-full object-cover grayscale" alt="Li"></div>
-                                <div class="w-10 h-10 rounded-full border-2 border-white overflow-hidden"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&amp;fit=crop&amp;w=200&amp;q=80" class="w-full h-full object-cover grayscale" alt="Lin"></div>
+                                <div class="w-10 h-10 rounded-full border-2 border-white overflow-hidden"><img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=200&q=80" class="w-full h-full object-cover grayscale" alt="Zhang"></div>
+                                <div class="w-10 h-10 rounded-full border-2 border-white overflow-hidden"><img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80" class="w-full h-full object-cover grayscale" alt="Li"></div>
+                                <div class="w-10 h-10 rounded-full border-2 border-white overflow-hidden"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80" class="w-full h-full object-cover grayscale" alt="Lin"></div>
                             </div>
                             <span class="text-blue-600 font-bold text-sm flex items-center gap-2 group-hover:translate-x-1 transition">
                                 閱讀他們的故事 <span class="material-symbols-outlined text-lg">arrow_forward</span>
                             </span>
                         </div>
+                    </div>
+                </article>
+
+                <!-- NEW: Part 2.5 Investment Decoding -->
+                <article onclick="openArticle('investment-decode')" class="cursor-pointer bg-white rounded-2xl shadow-sm hover:shadow-2xl transition duration-500 mb-10 overflow-hidden group border border-gray-100 border-l-8 border-l-teal-600">
+                    <div class="p-8 md:p-10">
+                        <div class="flex justify-between items-start mb-6">
+                            <div class="article-tag text-teal-600 font-bold text-xs tracking-wider uppercase bg-teal-50 px-2 py-1 rounded flex items-center gap-1">
+                                <span class="material-symbols-outlined text-sm">key</span>
+                                獨家揭密
+                            </div>
+                        </div>
+                        <h3 class="font-serif font-bold text-2xl md:text-3xl mb-4 text-gray-900 group-hover:text-teal-600 transition leading-tight">
+                            獨家解密：投資區當年伸出的那隻手<br>
+                            <span class="text-gray-500 text-xl font-medium mt-2 block">—— 錢是如何變厚的？</span>
+                        </h3>
+                        <p class="text-gray-600 mb-6 text-base leading-relaxed">
+                            為什麼鼎捷能從「只賺產品的錢」變成「賺資本增值的錢」？深入拆解「商投聯動」的底層邏輯，看那隻看不見的手，如何在 0-1、1-10 到 10-N 的過程中，將 20 億市值的殼公司，變成 64 億的資本帝國。
+                        </p>
+                        <span class="text-teal-600 font-bold text-sm flex items-center gap-2 group-hover:translate-x-1 transition">
+                            查看資本運作圖解 <span class="material-symbols-outlined text-lg">visibility</span>
+                        </span>
                     </div>
                 </article>
 
@@ -614,7 +895,7 @@ a);requestAnimationFrame(function(){g(document.body)})})}var l=["material-icons"
                     </div>
                     <div class="p-10 w-full flex flex-col md:flex-row items-center gap-8 relative z-10">
                         <div class="md:w-1/3 text-center md:text-left">
-                            <img src="https://images.unsplash.com/photo-1586281380349-632531db7ed4?auto=format&amp;fit=crop&amp;w=800&amp;q=80" class="rounded-lg shadow-2xl border border-white/20 transform -rotate-3 group-hover:rotate-0 transition duration-500 w-full" alt="Secret Report">
+                            <img src="https://images.unsplash.com/photo-1586281380349-632531db7ed4?auto=format&fit=crop&w=800&q=80" class="rounded-lg shadow-2xl border border-white/20 transform -rotate-3 group-hover:rotate-0 transition duration-500 w-full" alt="Secret Report">
                         </div>
                         <div class="md:w-2/3">
                             <div class="flex items-center gap-2 mb-2">
@@ -634,7 +915,7 @@ a);requestAnimationFrame(function(){g(document.body)})})}var l=["material-icons"
                     </div>
                 </article>
 
-                <!-- Part 4: Ye's Levels -->
+                <!-- NEW: Ye's Levels (UPDATED FROM CONFLICT) -->
                 <article onclick="openArticle('ye-levels')" class="cursor-pointer bg-white rounded-2xl shadow-sm hover:shadow-2xl transition duration-500 mb-10 overflow-hidden group border border-gray-100 border-l-8 border-purple-600">
                     <div class="p-8 md:p-10">
                         <div class="flex justify-between items-start mb-6">
@@ -645,10 +926,10 @@ a);requestAnimationFrame(function(){g(document.body)})})}var l=["material-icons"
                         </div>
                         <h3 class="font-serif font-bold text-2xl md:text-3xl mb-4 text-gray-900 group-hover:text-purple-600 transition leading-tight">
                             獨家解密：葉董的戰略手稿<br>
-                            <span class="text-gray-500 text-xl font-medium mt-2 block">—— 生意思考的三個層次</span>
+                            <span class="text-gray-500 text-xl font-medium mt-2 block">—— 三層次戰略與三階段解方</span>
                         </h3>
                         <p class="text-gray-600 mb-6 text-base leading-relaxed">
-                            這不是一場簡單的會議，而是鼎捷數智轉型的理論基石。從「解決已知問題」的降本增效，到「重新定義問題」的範式創新，再到「回到本質」的第二曲線，葉子禎董事長用這三張圖，畫出了未來的路徑。
+                            這不是一場簡單的會議，而是鼎捷數智轉型的理論基石。從「解決已知問題」到「回到本質」，更重要的是：如何透過「主輔配」的動態循環來落地？
                         </p>
                         <span class="text-purple-600 font-bold text-sm flex items-center gap-2 group-hover:translate-x-1 transition">
                             查看手稿還原 <span class="material-symbols-outlined text-lg">visibility</span>
@@ -656,32 +937,36 @@ a);requestAnimationFrame(function(){g(document.body)})})}var l=["material-icons"
                     </div>
                 </article>
 
-                <!-- Part 5: Tai He's Strategic Map / Metis Deconstruction (INTEGRATED HERE) -->
+                <!-- Part 5: Tai He's Strategic Map -->
                 <article onclick="openArticle('strategy-map')" class="cursor-pointer bg-white rounded-2xl shadow-sm hover:shadow-2xl transition duration-500 mb-10 overflow-hidden group border border-gray-100 md:col-span-2">
                     <div class="md:flex">
                         <div class="md:w-1/2 relative overflow-hidden bg-gradient-to-br from-indigo-900 to-blue-800 p-8 flex items-center justify-center">
-                            <!-- Metis Mini Visual -->
-                            <div class="relative w-full h-48 flex items-center justify-center flex-col gap-2">
-                                <div class="bg-cyan-300 w-16 h-4 rounded-full opacity-60 animate-pulse"></div>
-                                <div class="bg-blue-400 w-24 h-4 rounded-full opacity-80"></div>
-                                <div class="bg-indigo-500 w-32 h-4 rounded-full"></div>
-                                <div class="bg-violet-600 w-20 h-4 rounded-full opacity-70"></div>
-                                <div class="absolute top-0 right-10 text-yellow-400 animate-bounce">
-                                    <span class="material-symbols-outlined">arrow_downward</span>
+                            <!-- Animated Abstract Graph Representation -->
+                            <div class="relative w-full h-48 flex items-center justify-center">
+                                <div class="absolute w-32 h-32 border-2 border-blue-400/30 rounded-full animate-[spin_10s_linear_infinite]"></div>
+                                <div class="absolute w-48 h-48 border border-blue-300/20 rounded-full animate-[spin_15s_linear_infinite_reverse]"></div>
+                                <div class="relative z-10 bg-white/10 backdrop-blur-md p-4 rounded-xl border border-white/20 text-white text-center shadow-lg">
+                                    <span class="material-symbols-outlined text-4xl text-yellow-400 mb-2">hub</span>
+                                    <div class="font-bold text-lg">獨家揭密</div>
+                                    <div class="text-xs text-blue-200">泰龢生態進化論</div>
+                                </div>
+                                <!-- Orbiting Dots -->
+                                <div class="absolute w-full h-full animate-[spin_8s_linear_infinite]">
+                                    <div class="absolute top-0 left-1/2 -translate-x-1/2 w-3 h-3 bg-green-400 rounded-full shadow-[0_0_10px_rgba(74,222,128,0.8)]"></div>
                                 </div>
                             </div>
                             <div class="absolute top-4 left-4 bg-indigo-500/90 backdrop-blur text-white text-xs font-bold px-3 py-1 uppercase tracking-wider rounded-sm">Part 5 戰略解構</div>
                         </div>
                         <div class="md:w-1/2 p-8 md:p-10 flex flex-col justify-center">
-                            <div class="article-tag text-indigo-600 font-bold text-xs mb-3 tracking-wider uppercase">泰龢總的論述主軸</div>
+                            <div class="article-tag text-indigo-600 font-bold text-xs mb-3 tracking-wider uppercase">泰龢總提報重點</div>
                             <h3 class="font-serif font-bold text-2xl md:text-3xl mb-4 text-gray-900 group-hover:text-indigo-600 transition leading-tight">
-                                Metis 戰略解構：<br>從「造題」到「聚客」的無縫閉環
+                                以「數智」重構平台生態：<br>從趨勢造題到空陸協同
                             </h3>
                             <p class="text-gray-600 mb-6 text-base leading-relaxed">
-                                泰龢總的核心論述：如何通過「超趨勢解構」造題，利用「數智運行空間」與「多領域 Agent」承載，最終透過「空陸協同」實現高效聚客？這張圖看懂鼎捷的未來架構。
+                                「平台不是喊出來的，是『長』出來的。」泰龢總透過一張極具野心的生態圖譜，揭示了如何利用投資與園區加速，實現從數據底座到多領域 Agent 的價值躍遷。
                             </p>
                             <span class="text-indigo-600 font-bold text-sm flex items-center gap-2 group/btn uppercase tracking-widest">
-                                查看 Metis 架構圖 <span class="material-symbols-outlined text-lg transition-transform group-hover/btn:translate-x-1">play_circle</span>
+                                查看商業週刊獨家解構圖 <span class="material-symbols-outlined text-lg transition-transform group-hover/btn:translate-x-1">play_circle</span>
                             </span>
                         </div>
                     </div>
@@ -691,7 +976,7 @@ a);requestAnimationFrame(function(){g(document.body)})})}var l=["material-icons"
                 <article onclick="openArticle('article-3')" class="cursor-pointer bg-white rounded-2xl shadow-sm hover:shadow-2xl transition duration-500 overflow-hidden group border border-gray-100 flex flex-col">
                     <div class="md:flex">
                         <div class="md:w-5/12 h-56 md:h-auto overflow-hidden relative">
-                            <img src="https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&amp;fit=crop&amp;w=800&amp;q=80" class="w-full h-full object-cover transition duration-700 group-hover:scale-110" alt="Three Trees">
+                            <img src="https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=800&q=80" class="w-full h-full object-cover transition duration-700 group-hover:scale-110" alt="Three Trees">
                             <div class="absolute top-4 left-4 bg-emerald-600/90 backdrop-blur text-white text-xs font-bold px-3 py-1 uppercase tracking-wider rounded-sm">Part 4 制度革命</div>
                         </div>
                         <div class="md:w-7/12 p-8 flex flex-col">
@@ -773,7 +1058,7 @@ a);requestAnimationFrame(function(){g(document.body)})})}var l=["material-icons"
 <div id="reader-modal" class="article-modal">
     <!-- Progress Bar -->
     <div class="fixed top-0 left-0 w-full h-1 z-[110] bg-gray-200">
-        <div id="read-progress" class="h-full bg-bw-red transition-all duration-100" style="width: 34.5423%;"></div>
+        <div id="read-progress" class="h-full bg-bw-red transition-all duration-100" style="width: 0%;"></div>
     </div>
 
     <!-- Toolbar -->
@@ -786,175 +1071,13 @@ a);requestAnimationFrame(function(){g(document.body)})})}var l=["material-icons"
         </div>
         <div class="flex gap-2">
             <button class="p-2 text-gray-400 hover:text-gray-900"><span class="material-symbols-outlined">share</span></button>
-            <button onclick="downloadPage()" class="p-2 text-gray-400 hover:text-gray-900"><span class="material-symbols-outlined">download</span></button>
         </div>
     </div>
 
     <!-- Article Content Container -->
     <div class="max-w-3xl mx-auto px-6 py-12 pb-32" id="modal-content-area">
-    <div class="animate-fade-in-up pb-24">
-        <span class="text-indigo-600 font-bold text-xs uppercase tracking-widest mb-4 block">Part 5 戰略解構</span>
-        <h1 class="font-serif font-black text-4xl md:text-5xl text-gray-900 leading-tight mb-2">
-            泰龢總的 Metis 戰略解構
-        </h1>
-        <p class="text-xl text-gray-500 font-light mb-8">從「造題」到「聚客」的無縫閉環生態系。</p>
-
-        <div class="bg-slate-900 text-white p-8 md:p-12 rounded-3xl shadow-2xl relative overflow-hidden mb-12">
-            <!-- Background Effect -->
-            <div class="absolute inset-0 bg-gradient-to-br from-slate-900 via-indigo-950 to-slate-900"></div>
-            <div class="absolute inset-0 opacity-10" style="background-image: radial-gradient(#4f46e5 1px, transparent 1px); background-size: 30px 30px;"></div>
-
-            <div class="relative z-10">
-                <!-- Top Accelerator -->
-                <div class="flex justify-center mb-12">
-                    <div class="bg-white/10 backdrop-blur border border-green-400/50 text-green-400 px-6 py-2 rounded-full font-bold flex items-center gap-2 shadow-[0_0_15px_rgba(74,222,128,0.3)] animate-pulse">
-                        <span class="material-symbols-outlined">rocket_launch</span> 投資 / 政府 / 園區 (加速)
-                    </div>
-                </div>
-
-                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-                    
-                    <!-- Left Column: Drivers (Inputs) -->
-                    <div class="lg:col-span-3 flex flex-col gap-6">
-                        <!-- Card 1 -->
-                        <div class="bg-gradient-to-r from-blue-600 to-blue-500 p-4 rounded-l-2xl rounded-r-lg shadow-lg transform transition hover:-translate-x-2 relative group metis-wing-card">
-                            <div class="flex justify-between items-center mb-1">
-                                <h4 class="font-bold text-white text-lg">超趨勢解構</h4>
-                                <span class="material-symbols-outlined text-blue-200">trending_up</span>
-                            </div>
-                            <p class="text-xs text-blue-100 font-mono opacity-80">造題 (Create Topic)</p>
-                            <!-- Connecting Line -->
-                            <div class="absolute top-1/2 -right-8 w-8 h-0.5 bg-blue-500 hidden lg:block opacity-50"></div>
-                        </div>
-
-                        <!-- Card 2 -->
-                        <div class="bg-gradient-to-r from-blue-700 to-blue-600 p-4 rounded-l-2xl rounded-r-lg shadow-lg transform transition hover:-translate-x-2 relative group metis-wing-card">
-                            <div class="flex justify-between items-center mb-1">
-                                <h4 class="font-bold text-white text-lg">市場經營</h4>
-                                <span class="material-symbols-outlined text-blue-200">storefront</span>
-                            </div>
-                            <p class="text-xs text-blue-100 font-mono opacity-80">蒐題 (Select Topic)</p>
-                             <!-- Connecting Line -->
-                             <div class="absolute top-1/2 -right-8 w-8 h-0.5 bg-blue-600 hidden lg:block opacity-50"></div>
-                        </div>
-
-                        <!-- Card 3 -->
-                        <div class="bg-gradient-to-r from-blue-800 to-blue-700 p-4 rounded-l-2xl rounded-r-lg shadow-lg transform transition hover:-translate-x-2 relative group metis-wing-card">
-                            <div class="flex justify-between items-center mb-1">
-                                <h4 class="font-bold text-white text-lg">客戶需求</h4>
-                                <span class="material-symbols-outlined text-blue-200">rocket</span>
-                            </div>
-                            <p class="text-xs text-blue-100 font-mono opacity-80">出題 (Output Topic)</p>
-                             <!-- Connecting Line -->
-                             <div class="absolute top-1/2 -right-8 w-8 h-0.5 bg-blue-700 hidden lg:block opacity-50"></div>
-                        </div>
-                    </div>
-
-                    <!-- Center Column: The Core Stack -->
-                    <div class="lg:col-span-6 relative h-[400px] flex flex-col items-center justify-center">
-                        <!-- Curved Connectors Background (SVG) -->
-                        <svg class="absolute inset-0 w-full h-full pointer-events-none opacity-30" viewBox="0 0 400 400">
-                            <path d="M0,100 Q150,150 200,80" fill="none" stroke="#60a5fa" stroke-width="2" stroke-dasharray="5,5"></path>
-                            <path d="M0,200 Q150,200 200,200" fill="none" stroke="#60a5fa" stroke-width="2" stroke-dasharray="5,5"></path>
-                            <path d="M0,300 Q150,250 200,320" fill="none" stroke="#60a5fa" stroke-width="2" stroke-dasharray="5,5"></path>
-                            
-                            <path d="M400,100 Q250,150 200,80" fill="none" stroke="#2dd4bf" stroke-width="2" stroke-dasharray="5,5"></path>
-                            <path d="M400,200 Q250,200 200,200" fill="none" stroke="#2dd4bf" stroke-width="2" stroke-dasharray="5,5"></path>
-                            <path d="M400,300 Q250,250 200,320" fill="none" stroke="#2dd4bf" stroke-width="2" stroke-dasharray="5,5"></path>
-                        </svg>
-
-                        <!-- The Stack -->
-                        <div class="relative flex flex-col items-center -space-y-12 w-full max-w-sm">
-                            <!-- Level 4 -->
-                            <div class="metis-disc w-48 h-24 bg-gradient-to-b from-cyan-200 to-cyan-400 z-40 flex flex-col items-center justify-center text-center relative group cursor-pointer">
-                                <span class="material-symbols-outlined text-cyan-900 mb-1">smart_toy</span>
-                                <span class="font-black text-cyan-900 text-sm">多領域 Agent</span>
-                                <span class="text-[10px] text-cyan-800 opacity-0 group-hover:opacity-100 transition absolute bottom-2">AI 賦能</span>
-                            </div>
-                            <!-- Level 3 -->
-                            <div class="metis-disc w-56 h-28 bg-gradient-to-b from-indigo-300 to-indigo-500 z-30 flex flex-col items-center justify-center text-center pt-8 relative group cursor-pointer">
-                                <span class="font-black text-white text-sm">夥伴生態運行</span>
-                                <span class="text-[10px] text-indigo-100">Eco-System</span>
-                            </div>
-                            <!-- Level 2 -->
-                            <div class="metis-disc w-64 h-32 bg-gradient-to-b from-blue-400 to-blue-600 z-20 flex flex-col items-center justify-center text-center pt-10 relative group cursor-pointer">
-                                <span class="material-symbols-outlined text-white mb-1 text-sm">hub</span>
-                                <span class="font-black text-white text-sm">數智運行空間</span>
-                            </div>
-                            <!-- Level 1 -->
-                            <div class="metis-disc w-72 h-36 bg-gradient-to-b from-cyan-500 to-cyan-700 z-10 flex flex-col items-center justify-center text-center pt-12 relative group cursor-pointer">
-                                <span class="material-symbols-outlined text-white mb-1 text-sm">database</span>
-                                <span class="font-black text-white text-lg">數據底座</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Right Column: Marketing Platform (Outputs) -->
-                    <div class="lg:col-span-3">
-                        <div class="bg-gray-800/50 rounded-xl p-4 border border-teal-500/30 relative">
-                            <!-- Label -->
-                            <div class="absolute -top-3 left-1/2 -translate-x-1/2 bg-slate-900 px-2 text-teal-400 text-xs font-bold uppercase">營銷聚客平台</div>
-                            
-                            <div class="flex flex-col gap-4 mt-2">
-                                <!-- Card 1 -->
-                                <div class="bg-gradient-to-l from-teal-500 to-teal-400 p-4 rounded-l-lg rounded-r-2xl shadow-lg transform transition hover:translate-x-2 metis-wing-card-right group">
-                                    <div class="flex justify-between items-center mb-1">
-                                        <span class="material-symbols-outlined text-teal-100">campaign</span>
-                                        <h4 class="font-bold text-white text-lg">知識/體驗</h4>
-                                    </div>
-                                    <p class="text-xs text-teal-50 font-mono text-right opacity-80">聚客 (Acquisition)</p>
-                                </div>
-
-                                <!-- Card 2 -->
-                                <div class="bg-gradient-to-l from-teal-600 to-teal-500 p-4 rounded-l-lg rounded-r-2xl shadow-lg transform transition hover:translate-x-2 metis-wing-card-right group">
-                                    <div class="flex justify-between items-center mb-1">
-                                        <span class="material-symbols-outlined text-teal-100">search</span>
-                                        <h4 class="font-bold text-white text-lg">需求搜集</h4>
-                                    </div>
-                                    <p class="text-xs text-teal-50 font-mono text-right opacity-80">Data Gathering</p>
-                                </div>
-
-                                <!-- Card 3 -->
-                                <div class="bg-gradient-to-l from-teal-700 to-teal-600 p-4 rounded-l-lg rounded-r-2xl shadow-lg transform transition hover:translate-x-2 metis-wing-card-right group">
-                                    <div class="flex justify-between items-center mb-1">
-                                        <span class="material-symbols-outlined text-teal-100">flight_takeoff</span>
-                                        <h4 class="font-bold text-white text-lg">空陸協同</h4>
-                                    </div>
-                                    <p class="text-xs text-teal-50 font-mono text-right opacity-80">雙軸經營 (Dual Axis)</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                </div>
-            </div>
-        </div>
-
-        <div class="prose prose-lg max-w-none text-gray-700">
-            <h3 class="text-indigo-900 border-l-4 border-indigo-500 pl-4">解讀：泰龢總的「系統化」野心</h3>
-            <p>這張圖不僅僅是架構，更是一套「生生不息」的系統。泰龢總將鼎捷的未來拆解為三個核心動作：</p>
-            
-            <ul class="list-disc pl-6 space-y-4 my-8">
-                <li>
-                    <strong>左側造題 (Create)：</strong>
-                    <p class="text-sm text-gray-600 mt-1">我們不再被動等待客戶發球。通過對「超趨勢」的解構，我們主動定義市場議題，創造客戶尚未察覺的需求。</p>
-                </li>
-                <li>
-                    <strong>中間承載 (Process)：</strong>
-                    <p class="text-sm text-gray-600 mt-1">利用強大的「數據底座」與「Agent」技術，將需求轉化為可執行的服務。這裡不只有軟體，更有一個活的生態系在運轉。</p>
-                </li>
-                <li>
-                    <strong>右側聚客 (Acquire)：</strong>
-                    <p class="text-sm text-gray-600 mt-1">透過「空陸協同」，線上知識傳播與線下顧問服務雙管齊下，形成高效的獲客閉環。</p>
-                </li>
-            </ul>
-
-            <blockquote class="bg-indigo-50 border-l-4 border-indigo-500 p-4 italic text-indigo-900 my-8">
-                「Metis 不只是一個代號，它是智慧女神的名字。這代表我們從『賣功能』轉向『賣智慧』，用數據與知識，為客戶構建一個能自我進化的未來。」
-            </blockquote>
-        </div>
+        <!-- Content injected by JS -->
     </div>
-</div>
 </div>
 
 <!-- SECRET PAGE OVERLAY (Liu Bo's Report) -->
@@ -991,7 +1114,7 @@ a);requestAnimationFrame(function(){g(document.body)})})}var l=["material-icons"
 
         <!-- Content Body -->
         <div class="p-8 md:p-16 space-y-12">
-            
+            <!-- (Content of Liu Bo's report same as before...) -->
             <!-- Slide 1: Diagnosis -->
             <div class="ppt-slide">
                 <div class="ppt-badge">SLIDE 01: 現狀診斷</div>
@@ -1009,12 +1132,102 @@ a);requestAnimationFrame(function(){g(document.body)})})}var l=["material-icons"
                         </ul>
                     </div>
                     <div class="flex items-center justify-center">
-                        <!-- REPLACED with real Unsplash image -->
-                        <img src="https://images.unsplash.com/photo-1514328830208-6367b4b2b07f?auto=format&amp;fit=crop&amp;w=800&amp;q=80" class="rounded shadow-sm w-full object-cover h-64" alt="Friction Gears">
+                        <img src="https://images.unsplash.com/photo-1514328830208-6367b4b2b07f?auto=format&fit=crop&w=800&q=80" class="rounded shadow-sm w-full object-cover h-64" alt="Friction Gears">
                     </div>
                 </div>
             </div>
-            
+
+            <!-- Five Trees Animation Section -->
+            <div class="bg-gradient-to-b from-slate-800 to-black text-white p-10 rounded-xl shadow-2xl relative overflow-hidden not-prose">
+                <div class="absolute inset-0 opacity-10" style="background-image: url('https://www.transparenttextures.com/patterns/cubes.png');"></div>
+                <div class="text-center mb-12 relative z-10">
+                    <h3 class="text-3xl font-serif font-bold text-transparent bg-clip-text bg-gradient-to-r from-yellow-200 to-yellow-500 mb-4">
+                        「五木同堂」運作商業邏輯
+                    </h3>
+                    <p class="text-gray-400 text-sm max-w-xl mx-auto">
+                        從「單打獨鬥」到「森林生態」。請將滑鼠移動到下方的五棵樹上，查看它們如何盤根錯節，將企業從工具提供商轉變為全方位賦能者。
+                    </p>
+                </div>
+
+                <div class="tree-container">
+                    <!-- Roots Overlay (SVG) -->
+                    <svg class="root-system" viewBox="0 0 800 200" preserveAspectRatio="none">
+                        <defs>
+                            <linearGradient id="rootGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+                                <stop offset="0%" style="stop-color:#3b82f6;stop-opacity:0"></stop>
+                                <stop offset="50%" style="stop-color:#60a5fa;stop-opacity:1"></stop>
+                                <stop offset="100%" style="stop-color:#3b82f6;stop-opacity:0"></stop>
+                            </linearGradient>
+                        </defs>
+                        <!-- Connecting lines representing inter-departmental flow -->
+                        <path class="root-path" d="M100,20 Q400,180 700,20" fill="none" stroke="url(#rootGradient)" stroke-width="2" opacity="0.5"></path>
+                        <path class="root-path" d="M250,20 Q400,120 550,20" fill="none" stroke="url(#rootGradient)" stroke-width="2" opacity="0.6" style="animation-duration: 15s;"></path>
+                        <path class="root-path" d="M100,20 Q250,100 400,20" fill="none" stroke="url(#rootGradient)" stroke-width="2" opacity="0.4" style="animation-duration: 12s;"></path>
+                        <path class="root-path" d="M400,20 Q550,100 700,20" fill="none" stroke="url(#rootGradient)" stroke-width="2" opacity="0.4" style="animation-duration: 18s;"></path>
+                    </svg>
+
+                    <!-- Tree 1: Software -->
+                    <div class="tree-pillar" style="height: 280px;">
+                        <div class="tree-tooltip">
+                            <strong class="text-blue-600 block mb-1 border-b border-gray-200 pb-1">應用 (Software)</strong>
+                            傳統ERP優勢，累積海量客戶數據，是生態的基石與流量入口。
+                        </div>
+                        <div class="tree-body h-full flex items-end justify-center bg-gradient-to-t from-blue-900 via-blue-600 to-blue-400">
+                            <span class="tree-icon material-symbols-outlined">terminal</span>
+                        </div>
+                        <div class="tree-label text-blue-200">應用</div>
+                    </div>
+
+                    <!-- Tree 2: Platform -->
+                    <div class="tree-pillar" style="height: 340px;">
+                        <div class="tree-tooltip">
+                            <strong class="text-purple-600 block mb-1 border-b border-gray-200 pb-1">平台 (PaaS/AI)</strong>
+                            雅典娜大腦。數據驅動的中台能力，連接軟硬體，賦能智能決策。
+                        </div>
+                        <div class="tree-body h-full flex items-end justify-center bg-gradient-to-t from-purple-900 via-purple-600 to-purple-400">
+                            <span class="tree-icon material-symbols-outlined">psychology</span>
+                        </div>
+                        <div class="tree-label text-purple-200">平台</div>
+                    </div>
+
+                    <!-- Tree 3: Hardware -->
+                    <div class="tree-pillar" style="height: 260px;">
+                        <div class="tree-tooltip">
+                            <strong class="text-cyan-600 block mb-1 border-b border-gray-200 pb-1">裝備 (Hardware)</strong>
+                            OT層數據採集。讓設備會說話，實現軟硬一體化交付。
+                        </div>
+                        <div class="tree-body h-full flex items-end justify-center bg-gradient-to-t from-cyan-900 via-cyan-600 to-cyan-400">
+                            <span class="tree-icon material-symbols-outlined">precision_manufacturing</span>
+                        </div>
+                        <div class="tree-label text-cyan-200">裝備</div>
+                    </div>
+
+                    <!-- Tree 4: Park -->
+                    <div class="tree-pillar" style="height: 300px;">
+                        <div class="tree-tooltip">
+                            <strong class="text-emerald-600 block mb-1 border-b border-gray-200 pb-1">園區 (Park)</strong>
+                            物理載體。解決客戶擴產遷廠剛需，打造產業聚落，創造地產收益。
+                        </div>
+                        <div class="tree-body h-full flex items-end justify-center bg-gradient-to-t from-emerald-900 via-emerald-600 to-emerald-400">
+                            <span class="tree-icon material-symbols-outlined">domain</span>
+                        </div>
+                        <div class="tree-label text-emerald-200">園區</div>
+                    </div>
+
+                    <!-- Tree 5: Capital -->
+                    <div class="tree-pillar" style="height: 320px;">
+                        <div class="tree-tooltip">
+                            <strong class="text-amber-600 block mb-1 border-b border-gray-200 pb-1">資本 (Capital)</strong>
+                            金融活水。投資入園企業，解決資金瓶頸，並獲取投資收益，反哺生態。
+                        </div>
+                        <div class="tree-body h-full flex items-end justify-center bg-gradient-to-t from-amber-900 via-amber-600 to-amber-400">
+                            <span class="tree-icon material-symbols-outlined">monetization_on</span>
+                        </div>
+                        <div class="tree-label text-amber-200">資本</div>
+                    </div>
+                </div>
+            </div>
+
             <!-- Slide 2: Solutions Overview -->
             <div class="ppt-slide mt-12">
                 <div class="ppt-badge">SLIDE 02: 解決方案概覽</div>
@@ -1029,7 +1242,7 @@ a);requestAnimationFrame(function(){g(document.body)})})}var l=["material-icons"
                     </div>
                     <div class="bg-emerald-50 p-4 rounded border-t-4 border-emerald-600 hover:shadow-lg transition">
                         <div class="text-emerald-600 font-bold mb-2">第二種方式</div>
-                        <h4 class="text-lg font-black text-slate-800 mb-2">戰略性孵化新業務</h4>
+                        <h4 class="text-lg font-black text-slate-800 mb-2">戰略孵化新業務</h4>
                         <p class="text-sm text-slate-600">形成自上而下的組織績效。利用園區為載體，孵化軟硬體服務商。</p>
                     </div>
                     <div class="bg-amber-50 p-4 rounded border-t-4 border-amber-600 hover:shadow-lg transition">
@@ -1039,7 +1252,7 @@ a);requestAnimationFrame(function(){g(document.body)})})}var l=["material-icons"
                     </div>
                 </div>
             </div>
-            
+
             <div class="text-center pb-12 mt-12">
                 <button onclick="closeSecretPage()" class="text-slate-500 hover:text-slate-800 underline underline-offset-4 transition">
                     返回商業周刊封面故事
@@ -1049,175 +1262,8 @@ a);requestAnimationFrame(function(){g(document.body)})})}var l=["material-icons"
     </div>
 </div>
 
-<!-- TEMPLATES -->
-
-<!-- Template: Metis Strategy Map (Tai He) - COMPLETELY REDESIGNED BASED ON INPUT -->
-<template id="template-strategy-map">
-    <div class="animate-fade-in-up pb-24">
-        <span class="text-indigo-600 font-bold text-xs uppercase tracking-widest mb-4 block">Part 5 戰略解構</span>
-        <h1 class="font-serif font-black text-4xl md:text-5xl text-gray-900 leading-tight mb-2">
-            泰龢總的 Metis 戰略解構
-        </h1>
-        <p class="text-xl text-gray-500 font-light mb-8">從「造題」到「聚客」的無縫閉環生態系。</p>
-
-        <div class="bg-slate-900 text-white p-8 md:p-12 rounded-3xl shadow-2xl relative overflow-hidden mb-12">
-            <!-- Background Effect -->
-            <div class="absolute inset-0 bg-gradient-to-br from-slate-900 via-indigo-950 to-slate-900"></div>
-            <div class="absolute inset-0 opacity-10" style="background-image: radial-gradient(#4f46e5 1px, transparent 1px); background-size: 30px 30px;"></div>
-
-            <div class="relative z-10">
-                <!-- Top Accelerator -->
-                <div class="flex justify-center mb-12">
-                    <div class="bg-white/10 backdrop-blur border border-green-400/50 text-green-400 px-6 py-2 rounded-full font-bold flex items-center gap-2 shadow-[0_0_15px_rgba(74,222,128,0.3)] animate-pulse">
-                        <span class="material-symbols-outlined">rocket_launch</span> 投資 / 政府 / 園區 (加速)
-                    </div>
-                </div>
-
-                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-                    
-                    <!-- Left Column: Drivers (Inputs) -->
-                    <div class="lg:col-span-3 flex flex-col gap-6">
-                        <!-- Card 1 -->
-                        <div class="bg-gradient-to-r from-blue-600 to-blue-500 p-4 rounded-l-2xl rounded-r-lg shadow-lg transform transition hover:-translate-x-2 relative group metis-wing-card">
-                            <div class="flex justify-between items-center mb-1">
-                                <h4 class="font-bold text-white text-lg">超趨勢解構</h4>
-                                <span class="material-symbols-outlined text-blue-200">trending_up</span>
-                            </div>
-                            <p class="text-xs text-blue-100 font-mono opacity-80">造題 (Create Topic)</p>
-                            <!-- Connecting Line -->
-                            <div class="absolute top-1/2 -right-8 w-8 h-0.5 bg-blue-500 hidden lg:block opacity-50"></div>
-                        </div>
-
-                        <!-- Card 2 -->
-                        <div class="bg-gradient-to-r from-blue-700 to-blue-600 p-4 rounded-l-2xl rounded-r-lg shadow-lg transform transition hover:-translate-x-2 relative group metis-wing-card">
-                            <div class="flex justify-between items-center mb-1">
-                                <h4 class="font-bold text-white text-lg">市場經營</h4>
-                                <span class="material-symbols-outlined text-blue-200">storefront</span>
-                            </div>
-                            <p class="text-xs text-blue-100 font-mono opacity-80">蒐題 (Select Topic)</p>
-                             <!-- Connecting Line -->
-                             <div class="absolute top-1/2 -right-8 w-8 h-0.5 bg-blue-600 hidden lg:block opacity-50"></div>
-                        </div>
-
-                        <!-- Card 3 -->
-                        <div class="bg-gradient-to-r from-blue-800 to-blue-700 p-4 rounded-l-2xl rounded-r-lg shadow-lg transform transition hover:-translate-x-2 relative group metis-wing-card">
-                            <div class="flex justify-between items-center mb-1">
-                                <h4 class="font-bold text-white text-lg">客戶需求</h4>
-                                <span class="material-symbols-outlined text-blue-200">rocket</span>
-                            </div>
-                            <p class="text-xs text-blue-100 font-mono opacity-80">出題 (Output Topic)</p>
-                             <!-- Connecting Line -->
-                             <div class="absolute top-1/2 -right-8 w-8 h-0.5 bg-blue-700 hidden lg:block opacity-50"></div>
-                        </div>
-                    </div>
-
-                    <!-- Center Column: The Core Stack -->
-                    <div class="lg:col-span-6 relative h-[400px] flex flex-col items-center justify-center">
-                        <!-- Curved Connectors Background (SVG) -->
-                        <svg class="absolute inset-0 w-full h-full pointer-events-none opacity-30" viewBox="0 0 400 400">
-                            <path d="M0,100 Q150,150 200,80" fill="none" stroke="#60a5fa" stroke-width="2" stroke-dasharray="5,5"></path>
-                            <path d="M0,200 Q150,200 200,200" fill="none" stroke="#60a5fa" stroke-width="2" stroke-dasharray="5,5"></path>
-                            <path d="M0,300 Q150,250 200,320" fill="none" stroke="#60a5fa" stroke-width="2" stroke-dasharray="5,5"></path>
-                            
-                            <path d="M400,100 Q250,150 200,80" fill="none" stroke="#2dd4bf" stroke-width="2" stroke-dasharray="5,5"></path>
-                            <path d="M400,200 Q250,200 200,200" fill="none" stroke="#2dd4bf" stroke-width="2" stroke-dasharray="5,5"></path>
-                            <path d="M400,300 Q250,250 200,320" fill="none" stroke="#2dd4bf" stroke-width="2" stroke-dasharray="5,5"></path>
-                        </svg>
-
-                        <!-- The Stack -->
-                        <div class="relative flex flex-col items-center -space-y-12 w-full max-w-sm">
-                            <!-- Level 4 -->
-                            <div class="metis-disc w-48 h-24 bg-gradient-to-b from-cyan-200 to-cyan-400 z-40 flex flex-col items-center justify-center text-center relative group cursor-pointer">
-                                <span class="material-symbols-outlined text-cyan-900 mb-1">smart_toy</span>
-                                <span class="font-black text-cyan-900 text-sm">多領域 Agent</span>
-                                <span class="text-[10px] text-cyan-800 opacity-0 group-hover:opacity-100 transition absolute bottom-2">AI 賦能</span>
-                            </div>
-                            <!-- Level 3 -->
-                            <div class="metis-disc w-56 h-28 bg-gradient-to-b from-indigo-300 to-indigo-500 z-30 flex flex-col items-center justify-center text-center pt-8 relative group cursor-pointer">
-                                <span class="font-black text-white text-sm">夥伴生態運行</span>
-                                <span class="text-[10px] text-indigo-100">Eco-System</span>
-                            </div>
-                            <!-- Level 2 -->
-                            <div class="metis-disc w-64 h-32 bg-gradient-to-b from-blue-400 to-blue-600 z-20 flex flex-col items-center justify-center text-center pt-10 relative group cursor-pointer">
-                                <span class="material-symbols-outlined text-white mb-1 text-sm">hub</span>
-                                <span class="font-black text-white text-sm">數智運行空間</span>
-                            </div>
-                            <!-- Level 1 -->
-                            <div class="metis-disc w-72 h-36 bg-gradient-to-b from-cyan-500 to-cyan-700 z-10 flex flex-col items-center justify-center text-center pt-12 relative group cursor-pointer">
-                                <span class="material-symbols-outlined text-white mb-1 text-sm">database</span>
-                                <span class="font-black text-white text-lg">數據底座</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Right Column: Marketing Platform (Outputs) -->
-                    <div class="lg:col-span-3">
-                        <div class="bg-gray-800/50 rounded-xl p-4 border border-teal-500/30 relative">
-                            <!-- Label -->
-                            <div class="absolute -top-3 left-1/2 -translate-x-1/2 bg-slate-900 px-2 text-teal-400 text-xs font-bold uppercase">營銷聚客平台</div>
-                            
-                            <div class="flex flex-col gap-4 mt-2">
-                                <!-- Card 1 -->
-                                <div class="bg-gradient-to-l from-teal-500 to-teal-400 p-4 rounded-l-lg rounded-r-2xl shadow-lg transform transition hover:translate-x-2 metis-wing-card-right group">
-                                    <div class="flex justify-between items-center mb-1">
-                                        <span class="material-symbols-outlined text-teal-100">campaign</span>
-                                        <h4 class="font-bold text-white text-lg">知識/體驗</h4>
-                                    </div>
-                                    <p class="text-xs text-teal-50 font-mono text-right opacity-80">聚客 (Acquisition)</p>
-                                </div>
-
-                                <!-- Card 2 -->
-                                <div class="bg-gradient-to-l from-teal-600 to-teal-500 p-4 rounded-l-lg rounded-r-2xl shadow-lg transform transition hover:translate-x-2 metis-wing-card-right group">
-                                    <div class="flex justify-between items-center mb-1">
-                                        <span class="material-symbols-outlined text-teal-100">search</span>
-                                        <h4 class="font-bold text-white text-lg">需求搜集</h4>
-                                    </div>
-                                    <p class="text-xs text-teal-50 font-mono text-right opacity-80">Data Gathering</p>
-                                </div>
-
-                                <!-- Card 3 -->
-                                <div class="bg-gradient-to-l from-teal-700 to-teal-600 p-4 rounded-l-lg rounded-r-2xl shadow-lg transform transition hover:translate-x-2 metis-wing-card-right group">
-                                    <div class="flex justify-between items-center mb-1">
-                                        <span class="material-symbols-outlined text-teal-100">flight_takeoff</span>
-                                        <h4 class="font-bold text-white text-lg">空陸協同</h4>
-                                    </div>
-                                    <p class="text-xs text-teal-50 font-mono text-right opacity-80">雙軸經營 (Dual Axis)</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                </div>
-            </div>
-        </div>
-
-        <div class="prose prose-lg max-w-none text-gray-700">
-            <h3 class="text-indigo-900 border-l-4 border-indigo-500 pl-4">解讀：泰龢總的「系統化」野心</h3>
-            <p>這張圖不僅僅是架構，更是一套「生生不息」的系統。泰龢總將鼎捷的未來拆解為三個核心動作：</p>
-            
-            <ul class="list-disc pl-6 space-y-4 my-8">
-                <li>
-                    <strong>左側造題 (Create)：</strong>
-                    <p class="text-sm text-gray-600 mt-1">我們不再被動等待客戶發球。通過對「超趨勢」的解構，我們主動定義市場議題，創造客戶尚未察覺的需求。</p>
-                </li>
-                <li>
-                    <strong>中間承載 (Process)：</strong>
-                    <p class="text-sm text-gray-600 mt-1">利用強大的「數據底座」與「Agent」技術，將需求轉化為可執行的服務。這裡不只有軟體，更有一個活的生態系在運轉。</p>
-                </li>
-                <li>
-                    <strong>右側聚客 (Acquire)：</strong>
-                    <p class="text-sm text-gray-600 mt-1">透過「空陸協同」，線上知識傳播與線下顧問服務雙管齊下，形成高效的獲客閉環。</p>
-                </li>
-            </ul>
-
-            <blockquote class="bg-indigo-50 border-l-4 border-indigo-500 p-4 italic text-indigo-900 my-8">
-                「Metis 不只是一個代號，它是智慧女神的名字。這代表我們從『賣功能』轉向『賣智慧』，用數據與知識，為客戶構建一個能自我進化的未來。」
-            </blockquote>
-        </div>
-    </div>
-</template>
-
-<!-- Template 1: Shengzhou Shock (Part 1) -->
+<!-- Templates for Standard Articles (Articles 1, 2, 2.5, 3, 5 are kept) -->
+<!-- ... (Previous templates) ... -->
 <template id="template-article-1">
     <div class="animate-fade-in-up">
         <span class="text-bw-red font-bold text-xs uppercase tracking-widest mb-4 block">Part 1 現場直擊</span>
@@ -1225,7 +1271,7 @@ a);requestAnimationFrame(function(){g(document.body)})})}var l=["material-icons"
             嵊州震撼：<br>為什麼我們連客戶的大門都進不去？
         </h1>
         <div class="flex items-center gap-4 mb-10 text-sm text-gray-500 border-b border-gray-100 pb-6">
-            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&amp;fit=crop&amp;w=200&amp;q=80" class="w-10 h-10 rounded-full grayscale bg-gray-200 object-cover" alt="Editor">
+            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=200&q=80" class="w-10 h-10 rounded-full grayscale bg-gray-200 object-cover" alt="Editor">
             <div>
                 <span class="font-bold text-gray-900">文／李政豪</span>
                 <span class="mx-2">|</span>
@@ -1262,7 +1308,6 @@ a);requestAnimationFrame(function(){g(document.body)})})}var l=["material-icons"
     </div>
 </template>
 
-<!-- Template 2: Colleagues' Testimonials (Part 2) -->
 <template id="template-article-2">
     <div class="animate-fade-in-up">
         <span class="text-blue-600 font-bold text-xs uppercase tracking-widest mb-4 block">Part 2 三支柱實戰錄</span>
@@ -1270,14 +1315,12 @@ a);requestAnimationFrame(function(){g(document.body)})})}var l=["material-icons"
             「在用友我是乙方，<br>在這裡是座上賓」
         </h1>
         
-        <!-- NEW: Dynamic Logic Diagram for Part 2 -->
         <div class="bg-gray-50 rounded-2xl p-8 mb-10 border border-gray-200">
             <h3 class="font-bold text-gray-900 mb-6 flex items-center gap-2">
                 <span class="material-symbols-outlined text-blue-600">compare_arrows</span> 
                 身份躍遷：從叫賣到賦能
             </h3>
             <div class="flex flex-col md:flex-row items-center gap-8 justify-center">
-                <!-- Left: Traditional -->
                 <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100 w-full md:w-5/12 text-center logic-card group">
                     <div class="text-gray-400 mb-2 text-xs font-bold uppercase tracking-widest">過去 (Traditional)</div>
                     <div class="w-16 h-16 mx-auto bg-gray-100 rounded-full flex items-center justify-center mb-4 group-hover:bg-gray-200 transition">
@@ -1293,7 +1336,6 @@ a);requestAnimationFrame(function(){g(document.body)})})}var l=["material-icons"
                     </div>
                 </div>
 
-                <!-- Arrow -->
                 <div class="text-blue-500 logic-arrow hidden md:block">
                     <span class="material-symbols-outlined text-4xl">arrow_forward</span>
                 </div>
@@ -1301,7 +1343,6 @@ a);requestAnimationFrame(function(){g(document.body)})})}var l=["material-icons"
                     <span class="material-symbols-outlined text-4xl">arrow_forward</span>
                 </div>
 
-                <!-- Right: Three Pillars -->
                 <div class="bg-gradient-to-br from-blue-50 to-white p-6 rounded-xl shadow-md border border-blue-200 w-full md:w-5/12 text-center logic-card group relative overflow-hidden">
                     <div class="absolute top-0 right-0 bg-blue-600 text-white text-[10px] font-bold px-2 py-1 rounded-bl-lg">鼎捷模式</div>
                     <div class="text-blue-600 mb-2 text-xs font-bold uppercase tracking-widest">現在 (Spiral Storm)</div>
@@ -1324,12 +1365,11 @@ a);requestAnimationFrame(function(){g(document.body)})})}var l=["material-icons"
 
         <div class="prose prose-lg max-w-none">
             <div class="space-y-12 my-10 not-prose">
-                <!-- Person 1 -->
                 <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 relative overflow-hidden group hover:shadow-lg transition">
                     <div class="absolute top-0 right-0 bg-amber-100 text-amber-700 text-xs font-bold px-3 py-1 rounded-bl-lg uppercase tracking-widest">呼應：資本支柱</div>
                     <div class="flex items-center gap-4 mb-6">
                         <div class="w-20 h-20 rounded-full bg-gray-200 overflow-hidden border-2 border-white shadow-md">
-                            <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&amp;fit=crop&amp;w=200&amp;q=80" class="w-full h-full object-cover grayscale" alt="Zhang">
+                            <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=200&q=80" class="w-full h-full object-cover grayscale" alt="Zhang">
                         </div>
                         <div>
                             <h4 class="font-bold text-2xl text-gray-900 font-serif">張總 / 杭州總經理</h4>
@@ -1348,12 +1388,11 @@ a);requestAnimationFrame(function(){g(document.body)})})}var l=["material-icons"
                     </div>
                 </div>
 
-                <!-- Person 2 -->
                 <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 relative overflow-hidden group hover:shadow-lg transition">
                     <div class="absolute top-0 right-0 bg-emerald-100 text-emerald-700 text-xs font-bold px-3 py-1 rounded-bl-lg uppercase tracking-widest">呼應：園區支柱</div>
                     <div class="flex items-center gap-4 mb-6">
                         <div class="w-20 h-20 rounded-full bg-gray-200 overflow-hidden border-2 border-white shadow-md">
-                            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&amp;fit=crop&amp;w=200&amp;q=80" class="w-full h-full object-cover grayscale" alt="Li">
+                            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80" class="w-full h-full object-cover grayscale" alt="Li">
                         </div>
                         <div>
                             <h4 class="font-bold text-2xl text-gray-900 font-serif">李經理 / 溫州業務經理</h4>
@@ -1369,12 +1408,11 @@ a);requestAnimationFrame(function(){g(document.body)})})}var l=["material-icons"
                     </div>
                 </div>
 
-                <!-- Person 3 -->
                 <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 relative overflow-hidden group hover:shadow-lg transition">
                     <div class="absolute top-0 right-0 bg-blue-100 text-blue-700 text-xs font-bold px-3 py-1 rounded-bl-lg uppercase tracking-widest">呼應：尊榮感</div>
                     <div class="flex items-center gap-4 mb-6">
                         <div class="w-20 h-20 rounded-full bg-gray-200 overflow-hidden border-2 border-white shadow-md">
-                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&amp;fit=crop&amp;w=200&amp;q=80" class="w-full h-full object-cover grayscale" alt="Lin">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80" class="w-full h-full object-cover grayscale" alt="Lin">
                         </div>
                         <div>
                             <h4 class="font-bold text-2xl text-gray-900 font-serif">林總 / 上海總經理</h4>
@@ -1394,7 +1432,134 @@ a);requestAnimationFrame(function(){g(document.body)})})}var l=["material-icons"
     </div>
 </template>
 
-<!-- Template 3: The Tree Strategy & Salary Revolution -->
+<template id="template-investment-decode">
+    <div class="animate-fade-in-up pb-24">
+        <span class="text-teal-600 font-bold text-xs uppercase tracking-widest mb-4 block">Part 2.5 資本解密</span>
+        <h1 class="font-serif font-black text-4xl md:text-5xl text-gray-900 leading-tight mb-8">
+            投資區當年伸出的那隻手<br>
+            <span class="text-3xl text-gray-500 font-light">—— 錢是如何變厚的？</span>
+        </h1>
+
+        <div class="prose prose-lg max-w-none">
+            <p class="drop-cap">當</p>
+            <p>張總在杭州靠著投資客戶賺到第一桶金時，很多人以為這只是運氣。但打開鼎捷內部的戰略圖紙，你會發現這是一場精密設計的局。</p>
+            <p>投資區伸出的那隻手，不只是「給錢」，而是「拉你一把」。</p>
+        </div>
+
+        <!-- Section 1: 0-1 to 10-N Growth Logic -->
+        <div class="mt-12 mb-12">
+            <h3 class="font-bold text-2xl text-gray-800 mb-6 border-l-4 border-teal-500 pl-4">1. 夥伴的三階段進化論</h3>
+            <div class="growth-container">
+                <div class="capital-cloud shadow-md">
+                    <span class="material-symbols-outlined rain-drop">water_drop</span>
+                    <span>資本 (Capital)</span>
+                    <span class="material-symbols-outlined rain-drop" style="animation-delay: 0.5s">water_drop</span>
+                </div>
+                
+                <!-- Stage 1: 0-1 -->
+                <div class="growth-stage group hover:bg-teal-50">
+                    <div class="absolute top-20 w-full text-center opacity-0 group-hover:opacity-100 transition text-teal-600 font-bold text-sm">
+                        引薦 & 孵化
+                    </div>
+                    <div class="text-center mb-4">
+                        <span class="material-symbols-outlined plant-icon text-green-400">sprout</span>
+                    </div>
+                    <div class="text-center pb-4">
+                        <div class="text-xl font-black text-gray-800">0-1</div>
+                        <div class="text-sm text-gray-500 font-bold">孵化期</div>
+                        <div class="mt-2 text-xs text-gray-400">需求：訂單/場景</div>
+                    </div>
+                </div>
+
+                <!-- Stage 2: 1-10 -->
+                <div class="growth-stage group hover:bg-blue-50">
+                    <div class="absolute top-20 w-full text-center opacity-0 group-hover:opacity-100 transition text-blue-600 font-bold text-sm">
+                        加注投資
+                    </div>
+                    <div class="text-center mb-4">
+                        <span class="material-symbols-outlined plant-icon text-green-500">park</span>
+                    </div>
+                    <div class="text-center pb-4">
+                        <div class="text-xl font-black text-gray-800">1-10</div>
+                        <div class="text-sm text-gray-500 font-bold">加速期</div>
+                        <div class="mt-2 text-xs text-gray-400">需求：商機/方案</div>
+                    </div>
+                </div>
+
+                <!-- Stage 3: 10-N -->
+                <div class="growth-stage group hover:bg-amber-50">
+                    <div class="absolute top-20 w-full text-center opacity-0 group-hover:opacity-100 transition text-amber-600 font-bold text-sm">
+                        併購 / 收穫
+                    </div>
+                    <div class="text-center mb-4">
+                        <span class="material-symbols-outlined plant-icon text-green-700">forest</span>
+                    </div>
+                    <div class="text-center pb-4">
+                        <div class="text-xl font-black text-gray-800">10-N</div>
+                        <div class="text-sm text-gray-500 font-bold">收穫期</div>
+                        <div class="mt-2 text-xs text-gray-400">需求：新產品/業務</div>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-gray-100 p-4 text-center text-sm text-gray-600 rounded-b-lg border-t border-gray-200">
+                營運區 (業務單位) 提供養分 ⬆️
+            </div>
+        </div>
+
+        <div class="prose prose-lg max-w-none">
+            <p>這是一個「魚幫水，水幫魚」的過程：</p>
+            <ul>
+                <li><strong>0-1 孵化：</strong> 業務單位發現有潛力的小苗（新方案），資本進場澆水（孵化）。</li>
+                <li><strong>1-10 加速：</strong> 小苗長大需要更多養分，資本加注，業務單位導入更多商機。</li>
+                <li><strong>10-N 收穫：</strong> 變成大樹後，集團透過「併購」將其納入版圖，投資獲得回報，業務獲得新產品線。</li>
+            </ul>
+        </div>
+
+        <!-- Section 2: The Money Flow -->
+        <div class="mt-16">
+            <h3 class="font-bold text-2xl text-gray-800 mb-6 border-l-4 border-blue-500 pl-4">2. 資本鍊金術：從 20 億到 64 億的魔法</h3>
+            <p class="text-gray-600 mb-8">這不是魔術，是數學。看看鼎捷如何透過「併購基金」讓資產價值翻倍：</p>
+            
+            <div class="bg-slate-50 p-8 rounded-xl border border-slate-200 money-flow-chart">
+                <!-- Step 1 -->
+                <div class="flex flex-col md:flex-row items-center gap-4">
+                    <div class="flow-node flex-1">
+                        <div class="text-xs text-gray-500 uppercase">Step 1</div>
+                        <div>設立併購基金</div>
+                        <div class="text-xs text-blue-600">鼎捷出資 40%</div>
+                    </div>
+                    <div class="flow-arrow md:rotate-0 rotate-90">➔</div>
+                    <div class="flow-node flex-1 highlight">
+                        <div class="text-xs text-blue-500 uppercase">Target</div>
+                        <div>收購 A 股殼公司</div>
+                        <div class="text-xs text-gray-500">市值約 20 億</div>
+                    </div>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="flex flex-col md:flex-row items-center gap-4 pl-0 md:pl-8 border-l-0 md:border-l-2 border-dashed border-gray-300 py-4">
+                    <div class="flex-1 text-center md:text-right pr-4">
+                        <span class="bg-red-100 text-red-800 px-2 py-1 rounded text-xs font-bold">關鍵動作</span>
+                        <div class="font-bold text-gray-800">資產置入</div>
+                        <div class="text-sm text-gray-600">將被孵化的優質資產裝入殼公司</div>
+                    </div>
+                    <div class="flow-arrow md:rotate-0 rotate-90">➔</div>
+                    <div class="flow-node flex-1 bg-red-50 border-red-200 text-red-900">
+                        <div class="text-xs text-red-500 uppercase">Result</div>
+                        <div class="text-xl">有實業的 A 股公司</div>
+                        <div class="font-black text-2xl mt-1">市值 64 億</div>
+                        <div class="text-xs text-gray-500">(1.6億利潤 x 40PE)</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-6 bg-yellow-50 border-l-4 border-yellow-400 p-4 text-sm text-yellow-900">
+                <strong>💡 核心邏輯：</strong> 我們持有的不再是「無資本溢價的實業股權」，而是「高市值的上市公司股權」。這中間的差價，就是投資區為集團創造的巨大「留存收益」，這些錢又回過頭來支持新的業務孵化，形成完美的閉環。
+            </div>
+        </div>
+    </div>
+</template>
+
 <template id="template-article-3">
     <div class="animate-fade-in-up">
         <span class="text-amber-600 font-bold text-xs uppercase tracking-widest mb-4 block">Part 3 制度革命</span>
@@ -1402,7 +1567,7 @@ a);requestAnimationFrame(function(){g(document.body)})})}var l=["material-icons"
             三棵樹的握手與<br>月發三薪的實驗
         </h1>
         <div class="flex items-center gap-4 mb-8 text-sm text-gray-500 border-b border-gray-100 pb-6">
-            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&amp;fit=crop&amp;w=200&amp;q=80" class="w-10 h-10 rounded-full grayscale bg-gray-200 object-cover" alt="Editor">
+            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=200&q=80" class="w-10 h-10 rounded-full grayscale bg-gray-200 object-cover" alt="Editor">
             <div>
                 <span class="font-bold text-gray-900">文／李政豪</span>
             </div>
@@ -1433,7 +1598,159 @@ a);requestAnimationFrame(function(){g(document.body)})})}var l=["material-icons"
     </div>
 </template>
 
-<!-- Template 4: Ye's Levels -->
+<!-- UPDATED: Tai He's Strategic Map with Exclusive Ecosystem Diagram -->
+<template id="template-strategy-map">
+    <div class="animate-fade-in-up pb-24">
+        <span class="text-indigo-600 font-bold text-xs uppercase tracking-widest mb-4 block">Part 5 戰略解構</span>
+        <h1 class="font-serif font-black text-4xl md:text-5xl text-gray-900 leading-tight mb-2">
+            泰龢總的生態進化論
+        </h1>
+        <p class="text-xl text-gray-500 font-light mb-8">解密：如何以「數智」重構平台生態，拓展多元生意板塊？</p>
+
+        <!-- Tai He Exclusive Reveal Diagram Container -->
+        <div class="bg-slate-900 text-white p-8 md:p-12 rounded-3xl shadow-2xl relative overflow-hidden mb-12 border-4 border-slate-800">
+            <!-- Background Effect -->
+            <div class="absolute inset-0 bg-gradient-to-br from-slate-900 via-indigo-950 to-slate-900"></div>
+            <div class="absolute inset-0 opacity-20" style="background-image: radial-gradient(circle at center, #1e3a8a 0%, transparent 70%);"></div>
+            
+            <div class="relative z-10">
+                <div class="text-center mb-8">
+                    <span class="bg-indigo-600 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-widest shadow-lg border border-indigo-400/50">商業週刊獨家解構</span>
+                    <h3 class="text-2xl font-bold text-white mt-4 mb-2 text-transparent bg-clip-text bg-gradient-to-r from-blue-200 to-indigo-400">以「數智」驅動的平台生態系</h3>
+                </div>
+
+                <!-- CSS-Based Ecosystem Diagram -->
+                <div class="eco-diagram-container group">
+                    <!-- Top Accelerator Arc -->
+                    <div class="eco-arc-container">
+                        <div class="eco-arc-dashed"></div>
+                        <div class="eco-arc-label">加速：投資 / 政府 / 園區</div>
+                    </div>
+
+                    <!-- Left Wing: Demand -->
+                    <div class="eco-wing left">
+                        <div class="eco-wing-label text-cyan-400">需求</div>
+                        <div class="eco-pill demand">趨勢解構 造題</div>
+                        <div class="eco-pill demand">市場經營 寬題</div>
+                        <div class="eco-pill demand">客戶需求 出題</div>
+                        <div class="eco-rocket">
+                            <span class="material-symbols-outlined">rocket_launch</span>
+                        </div>
+                    </div>
+
+                    <!-- Center Core: Sphere Stack -->
+                    <div class="eco-core">
+                        <div class="eco-core-section h-1/4">
+                            <span class="text-sm font-bold mb-1">多領域 Agent</span>
+                            <span class="material-symbols-outlined text-xl animate-bounce">smart_toy</span>
+                        </div>
+                        <div class="eco-core-divider"></div>
+                        <div class="eco-core-section h-1/4">
+                            <span class="text-sm font-bold mb-1">夥伴生態運行</span>
+                            <span class="material-symbols-outlined text-xl">handshake</span>
+                        </div>
+                        <div class="eco-core-divider"></div>
+                        <div class="eco-core-section h-1/3">
+                            <span class="text-sm font-bold mt-2">數智運行空間</span>
+                            <span class="material-symbols-outlined text-xl mt-1">database</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Base -->
+                    <div class="eco-base">數據底座</div>
+
+                    <!-- Right Wing: Marketing -->
+                    <div class="eco-wing right">
+                        <div class="eco-wing-label text-blue-400">營銷</div>
+                        <div class="eco-pill marketing">營銷聚客平台</div>
+                        <div class="eco-pill marketing">知識 / 體驗聚客</div>
+                        <div class="eco-pill marketing font-bold text-white bg-blue-600/40 border-blue-400">空陸協同 雙軸經營</div>
+                    </div>
+                </div>
+
+                <div class="mt-8 text-center">
+                    <p class="text-indigo-300 text-sm">將滑鼠移至下方階段，查看生態系的動態演進</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Interactive Strategy Steps (Linked to Diagram) -->
+        <div class="grid md:grid-cols-3 gap-8 strategy-path-container relative z-20">
+            <div class="strategy-step active group" onclick="activateEcoStep(this, 1)">
+                <div class="step-box relative overflow-hidden">
+                    <div class="absolute inset-0 bg-blue-600/10 group-hover:bg-blue-600/20 transition"></div>
+                    <div class="step-number">1</div>
+                    <h4 class="text-xl font-bold text-blue-400 mb-3">強內：豐富 Agent</h4>
+                    <p class="text-xs text-gray-400 mb-4">核心：老客驗證 & 造題</p>
+                    <div class="mt-auto text-xs text-gray-400">
+                        利用既有客戶需求「出題」，內部研發 Agent 進行「解題」。
+                    </div>
+                </div>
+                <div class="arrow-connector hidden md:block"></div>
+            </div>
+
+            <div class="strategy-step group" onclick="activateEcoStep(this, 2)">
+                <div class="step-box relative overflow-hidden">
+                    <div class="absolute inset-0 bg-indigo-600/10 group-hover:bg-indigo-600/20 transition"></div>
+                    <div class="step-number bg-indigo-500">2</div>
+                    <h4 class="text-xl font-bold text-indigo-400 mb-3">聚外：空陸協同</h4>
+                    <p class="text-xs text-gray-400 mb-4">核心：生態運行 & 聚客</p>
+                    <div class="mt-auto text-xs text-gray-400">
+                        透過「營銷聚客平台」與「投資/園區」加速器，吸引外部夥伴加入。
+                    </div>
+                </div>
+                <div class="arrow-connector hidden md:block"></div>
+            </div>
+
+            <div class="strategy-step group" onclick="activateEcoStep(this, 3)">
+                <div class="step-box relative overflow-hidden">
+                    <div class="absolute inset-0 bg-emerald-600/10 group-hover:bg-emerald-600/20 transition"></div>
+                    <div class="step-number bg-emerald-500">3</div>
+                    <h4 class="text-xl font-bold text-emerald-400 mb-3">平台：數智底座</h4>
+                    <p class="text-xs text-gray-400 mb-4">核心：數據驅動 & 擴展</p>
+                    <div class="mt-auto text-xs text-gray-400">
+                        底層數據打通，形成「數智運行空間」，支撐上層多領域生意。
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="prose prose-lg max-w-none text-gray-700 mt-12">
+            <h3 class="text-indigo-900 border-l-4 border-indigo-500 pl-4">深度解讀：從「單點軟體」到「立體生態」</h3>
+            <p>這張圖不僅是戰略藍圖，更是一份作戰地圖。泰龢總將鼎捷的轉型路徑拆解為三個維度的立體攻勢：</p>
+            
+            <ul class="list-disc pl-6 space-y-4">
+                <li>
+                    <strong>左翼攻勢 - 需求造題：</strong> 不再被動等待客戶發標書（出題）。透過<strong>「趨勢解構」</strong>主動為客戶「造題」，並在寬廣的市場中「蒐題」。這解決了傳統軟體銷售「被動挨打」的局面。
+                </li>
+                <li>
+                    <strong>右翼攻勢 - 空陸協同：</strong> 這是營銷模式的革命。<strong>「空軍」</strong>利用線上聚客平台與知識體驗進行廣泛覆蓋；<strong>「陸軍」</strong>則結合園區與投資進行地面推進。兩者結合，形成強大的獲客引力場。
+                </li>
+                <li>
+                    <strong>中軸驅動 - 數智底座：</strong> 這是生態的心臟。從最底層的<strong>數據底座</strong>向上輸送養分，構建出<strong>數智運行空間</strong>，讓夥伴與Agent能在這個土壤上生長。頂部的<strong>「投資/政府/園區」</strong>則像陽光與雨露，為整個生態提供加速動能。
+                </li>
+            </ul>
+
+            <blockquote class="bg-indigo-50 border-l-4 border-indigo-500 p-4 italic text-indigo-900 my-8">
+                「平台不是一個空殼，而是一個有生命力的循環系統。當需求（左翼）與營銷（右翼）在數智空間（中軸）交匯，生意就不再是線性的買賣，而是指數級的生態繁衍。」
+            </blockquote>
+
+            <!-- Unlock Secret Button -->
+            <div class="mt-12 text-center">
+                <button onclick="openArticle('cxo-summary')" class="group relative inline-flex items-center justify-center px-8 py-4 font-bold text-white transition-all duration-200 bg-indigo-600 font-lg rounded-full hover:bg-indigo-700 hover:shadow-lg focus:outline-none ring-offset-2 focus:ring-2 ring-indigo-400">
+                    <span class="absolute w-0 h-0 transition-all duration-300 ease-out bg-white rounded-full group-hover:w-56 group-hover:h-56 opacity-10"></span>
+                    <span class="relative flex items-center gap-3">
+                        <span class="material-symbols-outlined animate-pulse">lock_open</span>
+                        解鎖泰龢總最高商業機密
+                    </span>
+                </button>
+                <p class="mt-3 text-xs text-gray-500">限 CXO 級別權限查閱 | 2030 百城天網戰略</p>
+            </div>
+        </div>
+    </div>
+</template>
+
+<!-- UPDATED TEMPLATE: Chairman Ye's Strategic Levels with Cycle Diagram -->
 <template id="template-ye-levels">
     <div class="animate-fade-in-up pb-24">
         <span class="text-purple-600 font-bold text-xs uppercase tracking-widest mb-4 block">戰略筆記</span>
@@ -1455,7 +1772,6 @@ a);requestAnimationFrame(function(){g(document.body)})})}var l=["material-icons"
                 </div>
                 <div class="flex flex-col md:flex-row gap-8 relative z-10">
                     <div class="md:w-1/3 flex justify-center items-center">
-                        <!-- Funnel Visualization -->
                         <div class="flex flex-col items-center space-y-2 w-full">
                             <div class="w-full h-8 bg-blue-300 rounded-t-lg flex items-center justify-center text-xs font-bold text-white">ERP / MES / PLM</div>
                             <div class="w-3/4 h-16 bg-blue-400 flex items-center justify-center text-white font-bold shadow-lg relative">
@@ -1468,12 +1784,8 @@ a);requestAnimationFrame(function(){g(document.body)})})}var l=["material-icons"
                     <div class="md:w-2/3">
                         <p class="font-bold text-gray-900 text-lg mb-3">如何突破窄通道？</p>
                         <p class="text-gray-700 leading-relaxed mb-4">
-                            這是我們最熟悉的戰場。核心在於<strong>降本增效</strong>。面對產品同質化與增長放緩（如前三季營收僅微幅增長），我們必須思考：如何補強那「3倍增速」的落差？
+                            這是我們最熟悉的戰場。核心在於<strong>降本增效</strong>。面對產品同質化與增長放緩，我們必須思考：如何補強那「3倍增速」的落差？
                         </p>
-                        <div class="flex gap-2">
-                            <span class="bg-white px-3 py-1 rounded border border-blue-200 text-xs text-blue-600 font-bold">優化交付</span>
-                            <span class="bg-white px-3 py-1 rounded border-blue-200 text-xs text-blue-600 font-bold">提升人效</span>
-                        </div>
                     </div>
                 </div>
             </div>
@@ -1489,7 +1801,6 @@ a);requestAnimationFrame(function(){g(document.body)})})}var l=["material-icons"
                 </div>
                 <div class="flex flex-col md:flex-row gap-8 relative z-10">
                     <div class="md:w-1/3 flex justify-center items-center">
-                        <!-- Triangle Visualization -->
                         <div class="relative w-48 h-40">
                             <div class="absolute top-0 left-1/2 -translate-x-1/2 flex flex-col items-center transform hover:scale-110 transition">
                                 <span class="material-symbols-outlined text-3xl text-green-600">forest</span>
@@ -1503,14 +1814,13 @@ a);requestAnimationFrame(function(){g(document.body)})})}var l=["material-icons"
                                 <span class="material-symbols-outlined text-3xl text-amber-600">monetization_on</span>
                                 <span class="text-xs font-bold text-purple-900">投資</span>
                             </div>
-                            <!-- Arrows -->
                             <div class="absolute top-1/2 left-1/2 w-32 h-32 border-2 border-dashed border-purple-400 rounded-full -translate-x-1/2 -translate-y-1/2 opacity-50 animate-[spin_10s_linear_infinite]"></div>
                         </div>
                     </div>
                     <div class="md:w-2/3">
                         <p class="font-bold text-gray-900 text-lg mb-3">鐵三角聯動：主業-投資-園區</p>
                         <p class="text-gray-700 leading-relaxed mb-4">
-                            跳出單一軟體思維。利用<strong>園區</strong>作為物理載體，利用<strong>投資</strong>作為金融槓桿，為主業導入優質客戶與政府資源；同時，主業為園區與投資對象進行數位化賦能。這是一個<strong>互相利用、互相成就</strong>的閉環。
+                            跳出單一軟體思維。利用<strong>園區</strong>作為物理載體，利用<strong>投資</strong>作為金融槓桿，為主業導入優質客戶與政府資源。
                         </p>
                     </div>
                 </div>
@@ -1527,7 +1837,6 @@ a);requestAnimationFrame(function(){g(document.body)})})}var l=["material-icons"
                 </div>
                 <div class="flex flex-col md:flex-row gap-8 relative z-10">
                     <div class="md:w-1/3 flex justify-center items-center gap-4">
-                        <!-- Three Acorns Visualization -->
                         <div class="flex flex-col items-center gap-4">
                             <div class="flex items-center gap-2 bg-white p-2 rounded shadow-sm border border-red-100 w-32 justify-center hover:bg-red-50 transition">
                                 <span class="material-symbols-outlined text-amber-700">payments</span>
@@ -1546,18 +1855,248 @@ a);requestAnimationFrame(function(){g(document.body)})})}var l=["material-icons"
                     <div class="md:w-2/3">
                         <p class="font-bold text-gray-900 text-lg mb-3">用新生意換道超車：賺三份錢</p>
                         <p class="text-gray-700 leading-relaxed mb-4">
-                            這是對價值的終極追問。我們不只是為了賣產品，而是要構建一個<strong>生態型生意</strong>。讓員工從單純的領薪水，變成能分享<strong>投資收益（股權/分紅）</strong>的合夥人。這是用新的商業模式，實現非連續性的跨越式增長。
+                            這是對價值的終極追問。我們不只是為了賣產品，而是要構建一個<strong>生態型生意</strong>。讓員工從單純的領薪水，變成能分享<strong>投資收益（股權/分紅）</strong>的合夥人。
                         </p>
                     </div>
                 </div>
             </div>
-        </div>
 
-        <div class="prose prose-lg max-w-none text-gray-700 border-t border-gray-200 pt-8 mt-8">
-            <h3 class="font-serif text-2xl mb-4 text-center">戰略總結</h3>
-            <p class="text-center italic text-gray-600">
-                「我們不能只低頭拉車（LV1），也要抬頭看路（LV2），更要仰望星空，思考我們為何出發（LV3）。」
-            </p>
+            <!-- NEW SECTION: THE CYCLE DIAGRAM INTEGRATION -->
+            <div class="mt-16 bg-slate-100 p-8 rounded-2xl border border-slate-200">
+                <div class="flex flex-col md:flex-row items-center justify-between mb-8 gap-4">
+                    <h2 class="text-2xl font-bold text-slate-800 flex items-center">
+                        <span class="bg-slate-800 text-white w-8 h-8 rounded-full inline-flex items-center justify-center text-lg mr-3 font-mono">4</span>
+                        戰略落地：主輔配的動態演進
+                    </h2>
+                    
+                    <!-- Cycle Tabs -->
+                    <div class="flex bg-white rounded-lg p-1.5 shadow-sm border border-slate-200" id="cycle-tabs">
+                        <button onclick="switchCyclePhase(1)" id="cycle-tab-1" class="cycle-tab-btn active whitespace-nowrap px-4 py-2 rounded-md text-sm text-slate-600">階段一：主業為核</button>
+                        <button onclick="switchCyclePhase(2)" id="cycle-tab-2" class="cycle-tab-btn whitespace-nowrap px-4 py-2 rounded-md text-sm text-slate-600">階段二：輔角為核</button>
+                        <button onclick="switchCyclePhase(3)" id="cycle-tab-3" class="cycle-tab-btn whitespace-nowrap px-4 py-2 rounded-md text-sm text-slate-600">階段三：投資為核</button>
+                    </div>
+                </div>
+
+                <!-- Cycle Diagram Container -->
+                <div id="cycle-diagram-container" class="relative bg-white rounded-2xl p-8 md:p-12 shadow-lg shadow-slate-200/60 border border-slate-200/80 min-h-[550px] flex items-center justify-center">
+                    <!-- JS Generated Content will appear here -->
+                </div>
+            </div>
+
+            <div class="prose prose-lg max-w-none text-gray-700 border-t border-gray-200 pt-8 mt-8 text-center">
+                <h3 class="font-serif text-2xl mb-4">戰略總結</h3>
+                <p class="italic text-gray-600 mb-6">
+                    「我們不能只低頭拉車（LV1），也要抬頭看路（LV2），更要仰望星空，思考我們為何出發（LV3）。」
+                </p>
+                <!-- NEW LINK BUTTON TO CXO DASHBOARD -->
+                <button onclick="openArticle('cxo-summary')" class="bg-black text-white px-6 py-3 rounded-full font-bold hover:bg-gray-800 transition shadow-lg flex items-center gap-2 mx-auto">
+                    <span class="material-symbols-outlined">rocket_launch</span>
+                    進入 2026 CXO 戰略總結儀表板
+                </button>
+            </div>
+
+        </div>
+    </div>
+</template>
+
+<!-- NEW TEMPLATE: 2026 CXO Strategy Summary Dashboard (Immersive 3D) -->
+<template id="template-cxo-summary">
+    <!-- Background Canvas Container -->
+    <div id="cxo-canvas-container"></div>
+
+    <!-- Scrollable Content Overlay -->
+    <div class="relative z-10 w-full min-h-screen text-white font-sans">
+        
+        <!-- Header Section -->
+        <header class="sticky top-0 z-50 p-6 flex justify-between items-start pointer-events-none">
+            <div class="glass-panel p-4 rounded-xl border-l-4 border-blue-500 pointer-events-auto">
+                <h1 class="text-2xl md:text-3xl font-black text-white tracking-tight flex items-center gap-3">
+                    <span class="material-symbols-outlined text-blue-500 text-3xl">psychology</span>
+                    <span>2026 CXO <span class="text-blue-400">戰略總結</span></span>
+                </h1>
+                <div class="text-[10px] text-gray-400 mt-1 font-mono tracking-widest uppercase">From Thinking to Vision 2030</div>
+            </div>
+            
+            <div class="pointer-events-auto">
+                <!-- Scroll Helper Button -->
+                <button onclick="document.querySelector('#vision-section').scrollIntoView({ behavior: 'smooth' });" class="group relative px-5 py-2 rounded-xl bg-yellow-600/20 border border-yellow-500/50 hover:bg-yellow-600/40 text-yellow-300 transition-all">
+                    <div class="flex items-center gap-2 font-bold text-sm">
+                        <span>前往 2030 願景</span>
+                        <span class="material-symbols-outlined text-lg group-hover:rotate-45 transition-transform">rocket_launch</span>
+                    </div>
+                </button>
+            </div>
+        </header>
+
+        <!-- Content Body -->
+        <div class="container mx-auto px-4 pt-10 pb-32 max-w-5xl">
+
+            <!-- Intro Quote -->
+            <div class="glass-panel p-8 rounded-2xl mb-16 text-center border-t border-white/20">
+                <p class="text-xl md:text-2xl font-serif italic text-gray-300 leading-relaxed">
+                    「我們不能只低頭拉車，也要抬頭看路，更要仰望星空，思考我們為何出發。」
+                </p>
+                <div class="mt-4 text-sm text-blue-400 font-bold tracking-widest uppercase">— 葉子禎 · 戰略筆記</div>
+            </div>
+
+            <!-- Strategic Thinking Levels -->
+            <div class="space-y-12 mb-24">
+                <div class="flex items-center gap-4 mb-8">
+                    <div class="h-px bg-white/20 flex-1"></div>
+                    <h2 class="text-2xl font-bold text-white uppercase tracking-widest">Part 1. 戰略思考三層次</h2>
+                    <div class="h-px bg-white/20 flex-1"></div>
+                </div>
+
+                <!-- Level 1 -->
+                <div class="glass-card p-8 rounded-2xl border-l-blue relative overflow-hidden group">
+                    <div class="absolute top-0 right-0 p-8 opacity-10 group-hover:opacity-20 transition-opacity">
+                        <span class="material-symbols-outlined text-9xl text-blue-500">filter_alt</span>
+                    </div>
+                    <div class="relative z-10 flex flex-col md:flex-row gap-8">
+                        <div class="md:w-1/3 border-r border-white/10 pr-8">
+                            <div class="text-blue-400 text-xs font-bold uppercase mb-2">Level 01</div>
+                            <h3 class="text-3xl font-black text-white mb-2">解決已知問題</h3>
+                            <span class="bg-blue-500/20 text-blue-300 text-xs px-2 py-1 rounded">現有生意</span>
+                        </div>
+                        <div class="md:w-2/3">
+                            <p class="text-gray-300 mb-4 text-lg">如何突破 <span class="text-white font-bold">ERP / MES</span> 的存量競爭瓶頸？</p>
+                            <p class="text-sm text-gray-400 leading-relaxed mb-4">
+                                面對產品同質化與增長放緩，我們必須在既有的軌道上進行極致的「降本增效」。這是生存的基礎，但不是未來的全部。
+                            </p>
+                            <div class="flex gap-2">
+                                <span class="px-3 py-1 rounded bg-white/5 text-xs text-blue-300 border border-white/10">優化交付</span>
+                                <span class="px-3 py-1 rounded bg-white/5 text-xs text-blue-300 border border-white/10">提升人效</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Level 2 -->
+                <div class="glass-card p-8 rounded-2xl border-l-purple relative overflow-hidden group">
+                    <div class="absolute top-0 right-0 p-8 opacity-10 group-hover:opacity-20 transition-opacity">
+                        <span class="material-symbols-outlined text-9xl text-purple-500">change_history</span>
+                    </div>
+                    <div class="relative z-10 flex flex-col md:flex-row gap-8">
+                        <div class="md:w-1/3 border-r border-white/10 pr-8">
+                            <div class="text-purple-400 text-xs font-bold uppercase mb-2">Level 02</div>
+                            <h3 class="text-3xl font-black text-white mb-2">重新定義問題</h3>
+                            <span class="bg-purple-500/20 text-purple-300 text-xs px-2 py-1 rounded">創造新範式</span>
+                        </div>
+                        <div class="md:w-2/3">
+                            <p class="text-gray-300 mb-4 text-lg">跳出軟體思維，構建 <span class="text-white font-bold">鐵三角聯動</span>。</p>
+                            <p class="text-sm text-gray-400 leading-relaxed mb-4">
+                                利用「園區」作為物理載體，利用「投資」作為金融槓桿，為主業導入優質客戶。這是一個互相利用、互相成就的閉環。
+                            </p>
+                            <div class="grid grid-cols-3 gap-2 text-center text-xs text-gray-300">
+                                <div class="bg-purple-500/10 p-2 rounded border border-purple-500/20">主業 (Forest)</div>
+                                <div class="bg-purple-500/10 p-2 rounded border border-purple-500/20">園區 (Space)</div>
+                                <div class="bg-purple-500/10 p-2 rounded border border-purple-500/20">投資 (Capital)</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Level 3 -->
+                <div class="glass-card p-8 rounded-2xl border-l-red relative overflow-hidden group">
+                    <div class="absolute top-0 right-0 p-8 opacity-10 group-hover:opacity-20 transition-opacity">
+                        <span class="material-symbols-outlined text-9xl text-red-500">auto_awesome</span>
+                    </div>
+                    <div class="relative z-10 flex flex-col md:flex-row gap-8">
+                        <div class="md:w-1/3 border-r border-white/10 pr-8">
+                            <div class="text-red-400 text-xs font-bold uppercase mb-2">Level 03</div>
+                            <h3 class="text-3xl font-black text-white mb-2">回到本質思考</h3>
+                            <span class="bg-red-500/20 text-red-300 text-xs px-2 py-1 rounded">第二曲線</span>
+                        </div>
+                        <div class="md:w-2/3">
+                            <p class="text-gray-300 mb-4 text-lg">用新生意換道超車：<span class="text-white font-bold">賺三份錢</span>。</p>
+                            <p class="text-sm text-gray-400 leading-relaxed mb-4">
+                                這是對價值的終極追問。讓員工從單純的領薪水，變成能分享投資收益的合夥人。構建一個生態型生意，實現非連續性的跨越式增長。
+                            </p>
+                            <div class="flex gap-4">
+                                <div class="flex items-center gap-2 text-amber-400 text-xs font-bold"><span class="material-symbols-outlined text-sm">payments</span> 15號薪水</div>
+                                <div class="flex items-center gap-2 text-yellow-400 text-xs font-bold"><span class="material-symbols-outlined text-sm">military_tech</span> 5號獎金</div>
+                                <div class="flex items-center gap-2 text-red-400 text-xs font-bold"><span class="material-symbols-outlined text-sm">trending_up</span> 25號收益</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Divider -->
+            <div class="flex items-center justify-center mb-16">
+                <div class="h-16 w-px bg-gradient-to-b from-transparent via-white/50 to-transparent"></div>
+            </div>
+
+            <!-- Vision 2030 Section (Integrated 3D UI) -->
+            <div id="vision-section" class="mb-24">
+                <div class="text-center mb-12">
+                    <h2 class="text-4xl font-black text-white mb-4">2030 百城天網願景</h2>
+                    <p class="text-gray-400 max-w-2xl mx-auto">
+                        從戰略思想到落地執行，我們將在 2030 年達成「百園百城」的宏偉目標。
+                        以下數據為基於當前增長模型的預測儀表板。
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 w-full">
+                    <!-- Card 1 -->
+                    <div class="vision-card card-yellow rounded-3xl p-8 relative overflow-hidden group">
+                        <div class="absolute top-4 right-4 text-yellow-500/30 group-hover:text-yellow-500 transition-colors">
+                            <span class="material-symbols-outlined text-3xl">bar_chart</span>
+                        </div>
+                        <h3 class="text-yellow-500 font-bold text-xs tracking-widest uppercase mb-4">核心戰略目標</h3>
+                        <div class="text-6xl font-black text-white mb-2 text-glow-yellow font-mono">100<span class="text-3xl ml-2">億</span></div>
+                        <div class="text-gray-400 text-xs font-medium mb-6">五木營收逐年達成率</div>
+                        
+                        <!-- Mini Chart -->
+                        <div class="flex items-end gap-1 h-12 mt-4">
+                            <div class="w-1/6 bg-yellow-500/20 h-[20%] rounded-sm"></div>
+                            <div class="w-1/6 bg-yellow-500/30 h-[35%] rounded-sm"></div>
+                            <div class="w-1/6 bg-yellow-500/40 h-[50%] rounded-sm"></div>
+                            <div class="w-1/6 bg-yellow-500/50 h-[65%] rounded-sm"></div>
+                            <div class="w-1/6 bg-yellow-500/70 h-[80%] rounded-sm"></div>
+                            <div class="w-1/6 bg-yellow-500 h-[100%] rounded-sm animate-pulse"></div>
+                        </div>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="vision-card card-blue rounded-3xl p-8 relative overflow-hidden group">
+                        <div class="absolute top-4 right-4 text-blue-500/30 group-hover:text-blue-500 transition-colors">
+                            <span class="material-symbols-outlined text-3xl">hub</span>
+                        </div>
+                        <h3 class="text-blue-500 font-bold text-xs tracking-widest uppercase mb-4">百園百城</h3>
+                        <div class="text-6xl font-black text-white mb-2 text-glow-blue font-mono">100<span class="text-3xl ml-2">%</span></div>
+                        <div class="text-gray-400 text-xs font-medium mb-6">參股公司與園區進駐率</div>
+                        <div class="w-full bg-gray-700 h-1.5 rounded-full mt-8 overflow-hidden">
+                            <div class="bg-blue-500 h-full w-[97%] shadow-[0_0_10px_#3b82f6]"></div>
+                        </div>
+                        <div class="flex justify-between text-[10px] text-gray-500 mt-2">
+                            <span>Current: 97 Cities</span>
+                            <span>Target: 100</span>
+                        </div>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="vision-card card-green rounded-3xl p-8 relative overflow-hidden group">
+                        <div class="absolute top-4 right-4 text-emerald-500/30 group-hover:text-emerald-500 transition-colors">
+                            <span class="material-symbols-outlined text-3xl">paid</span>
+                        </div>
+                        <h3 class="text-emerald-500 font-bold text-xs tracking-widest uppercase mb-4">月領三薪</h3>
+                        <div class="text-6xl font-black text-white mb-2 text-glow-green font-mono">3.5<span class="text-3xl ml-2">X</span></div>
+                        <div class="text-gray-400 text-xs font-medium mb-6">三區薪資成長倍數</div>
+                        <div class="flex gap-2 mt-6">
+                            <span class="px-2 py-1 rounded bg-emerald-500/10 text-emerald-400 text-[10px] border border-emerald-500/20">Base +5%</span>
+                            <span class="px-2 py-1 rounded bg-purple-500/10 text-purple-400 text-[10px] border border-purple-500/20">Bonus +15%</span>
+                            <span class="px-2 py-1 rounded bg-yellow-500/10 text-yellow-400 text-[10px] border border-yellow-500/20">Equity +200%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+        
+        <!-- Footer Spacer to allow scrolling above the 3D background -->
+        <div class="h-[50vh] w-full flex items-center justify-center pointer-events-none">
+            <div class="text-white/20 text-sm font-mono tracking-widest uppercase animate-pulse">End of Strategic Report</div>
         </div>
     </div>
 </template>
@@ -1568,12 +2107,19 @@ a);requestAnimationFrame(function(){g(document.body)})})}var l=["material-icons"
     const contentArea = document.getElementById('modal-content-area');
     const progressBar = document.getElementById('read-progress');
 
+    // 3D Scene Variables
+    let cxoScene, cxoCamera, cxoRenderer, cxoFrameId;
+
     function openArticle(articleId) {
         let templateId;
         if (articleId === 'strategy-map') {
             templateId = 'template-strategy-map';
         } else if (articleId === 'ye-levels') {
             templateId = 'template-ye-levels';
+        } else if (articleId === 'investment-decode') {
+            templateId = 'template-investment-decode';
+        } else if (articleId === 'cxo-summary') {
+            templateId = 'template-cxo-summary';
         } else {
             templateId = 'template-' + articleId;
         }
@@ -1585,29 +2131,283 @@ a);requestAnimationFrame(function(){g(document.body)})})}var l=["material-icons"
             const clone = template.content.cloneNode(true);
             contentArea.appendChild(clone);
             
+            // Handle CXO Dashboard Special Mode
+            if (articleId === 'cxo-summary') {
+                modal.classList.add('cxo-mode');
+                // Allow modal content to take full width/height
+                contentArea.classList.remove('max-w-3xl', 'px-6', 'py-12');
+                contentArea.classList.add('w-full', 'h-full', 'p-0');
+                
+                // Initialize 3D Scene
+                setTimeout(initCXOScene, 100);
+            } else {
+                modal.classList.remove('cxo-mode');
+                // Reset standard article styles
+                contentArea.classList.add('max-w-3xl', 'px-6', 'py-12');
+                contentArea.classList.remove('w-full', 'h-full', 'p-0');
+            }
+
             modal.classList.add('active');
             document.body.style.overflow = 'hidden';
             modal.scrollTop = 0;
+
+            // Initialize other diagrams
+            if (articleId === 'ye-levels') {
+                setTimeout(() => { switchCyclePhase(1); }, 100);
+            } else if (articleId === 'strategy-map') {
+                setTimeout(() => { 
+                    const steps = document.querySelectorAll('.strategy-step');
+                    if(steps.length > 0) activateEcoStep(steps[0], 1);
+                }, 100);
+            }
         }
     }
 
     function closeArticle() {
+        // Cleanup 3D scene if closing CXO dashboard
+        if (modal.classList.contains('cxo-mode')) {
+            disposeCXOScene();
+            modal.classList.remove('cxo-mode');
+        }
+        
         modal.classList.remove('active');
         document.body.style.overflow = '';
     }
 
+    // --- CXO 3D Scene Logic ---
+    function initCXOScene() {
+        const container = document.getElementById('cxo-canvas-container');
+        if (!container) return;
+
+        const CONFIG = {
+            earthRadius: 10, 
+            cameraStart: { x: 0, y: 10, z: 30 }, 
+            colors: { earth: 0x1e40af, node: 0x22c55e, hq: 0xef4444 }
+        };
+        
+        cxoScene = new THREE.Scene();
+        cxoScene.fog = new THREE.FogExp2(0x000000, 0.02);
+        
+        cxoCamera = new THREE.PerspectiveCamera(50, window.innerWidth / window.innerHeight, 0.1, 1000);
+        cxoCamera.position.set(CONFIG.cameraStart.x, CONFIG.cameraStart.y, CONFIG.cameraStart.z);
+        
+        cxoRenderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+        cxoRenderer.setSize(window.innerWidth, window.innerHeight);
+        cxoRenderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+        container.appendChild(cxoRenderer.domElement);
+
+        // Lights
+        cxoScene.add(new THREE.AmbientLight(0xffffff, 0.2));
+        const sunLight = new THREE.DirectionalLight(0xffffff, 1.0);
+        sunLight.position.set(-30, 20, 30);
+        cxoScene.add(sunLight);
+        
+        // Earth Group
+        const earthGroup = new THREE.Group(); cxoScene.add(earthGroup);
+        earthGroup.add(new THREE.Mesh(
+            new THREE.IcosahedronGeometry(CONFIG.earthRadius, 2), 
+            new THREE.MeshBasicMaterial({ color: 0x1e3a8a, wireframe: true, transparent: true, opacity: 0.1 })
+        ));
+        
+        // Nodes
+        const phi = Math.PI * (3 - Math.sqrt(5)); 
+        for (let i = 0; i < 60; i++) {
+            const y = 1 - (i / (60 - 1)) * 2;
+            const radius = Math.sqrt(1 - y * y);
+            const theta = phi * i;
+            const x = CONFIG.earthRadius * Math.cos(theta) * radius;
+            const z = CONFIG.earthRadius * Math.sin(theta) * radius;
+            const isHQ = (i === 0); 
+            const node = new THREE.Mesh(
+                new THREE.SphereGeometry(isHQ ? 0.3 : 0.15, 8, 8), 
+                new THREE.MeshBasicMaterial({ color: isHQ ? CONFIG.colors.hq : CONFIG.colors.node })
+            );
+            node.position.set(x, CONFIG.earthRadius * y, z);
+            earthGroup.add(node);
+        }
+
+        // Stars
+        const starsGeo = new THREE.BufferGeometry(); const starsPos = [];
+        for(let i=0; i<1500; i++) starsPos.push((Math.random()-0.5)*400, (Math.random()-0.5)*400, (Math.random()-0.5)*400);
+        starsGeo.setAttribute('position', new THREE.Float32BufferAttribute(starsPos, 3));
+        cxoScene.add(new THREE.Points(starsGeo, new THREE.PointsMaterial({ color: 0xffffff, size: 0.3, transparent: true, opacity: 0.4 })));
+
+        const clock = new THREE.Clock();
+        function animate() {
+            cxoFrameId = requestAnimationFrame(animate);
+            const t = clock.getElapsedTime();
+            earthGroup.rotation.y = t * 0.05;
+            earthGroup.rotation.x = Math.sin(t * 0.1) * 0.1;
+            cxoRenderer.render(cxoScene, cxoCamera);
+        }
+        animate();
+
+        // Scroll interaction for Camera
+        const scrollContainer = document.querySelector('.article-modal'); // Scroll is on modal
+        if (scrollContainer) {
+            scrollContainer.addEventListener('scroll', () => {
+                if(!cxoCamera) return;
+                const scrollY = scrollContainer.scrollTop;
+                const maxScroll = scrollContainer.scrollHeight - window.innerHeight;
+                const progress = Math.min(scrollY / maxScroll, 1);
+                
+                cxoCamera.position.y = 10 - progress * 10;
+                cxoCamera.position.z = 30 - progress * 10;
+                cxoCamera.lookAt(0, 0, 0);
+            });
+        }
+    }
+
+    function disposeCXOScene() {
+        if (cxoFrameId) cancelAnimationFrame(cxoFrameId);
+        if (cxoRenderer) {
+            cxoRenderer.domElement.remove();
+            cxoRenderer.dispose();
+        }
+        cxoScene = null;
+        cxoCamera = null;
+    }
+
+    // Tai He Strategy Map Interactive Logic
+    function activateEcoStep(element, stepIndex) {
+        const steps = document.querySelectorAll('.strategy-step');
+        steps.forEach(s => s.classList.remove('active'));
+        element.classList.add('active');
+        
+        // Update Eco Diagram Highlights
+        const container = document.querySelector('.eco-diagram-container');
+        if(container) {
+            container.classList.remove('highlight-stage-1', 'highlight-stage-2', 'highlight-stage-3');
+            container.classList.add('highlight-stage-' + stepIndex);
+        }
+    }
+
+    // --- CYCLE DIAGRAM LOGIC (Integrated from Uploaded File) ---
+    const cyclePhaseConfig = {
+        1: { 
+            top: { title: '主 (平台 & 產品)', sub: '定義技術標準 · Agent 生態核心', tag: '絕對核心', colorClass: 'bg-core' },
+            left: { title: '配 (投資)', sub: '生態加速器', boxDesc: '補強技術拼圖', boxDesc2: '投資互補技術夥伴', colorClass: 'bg-wing-left' },
+            right: { title: '輔 (園區/營運)', sub: '場景孵化器', boxDesc: '提供落地場景', boxDesc2: '聚集高價值客戶', colorClass: 'bg-wing-right' },
+            lineText: '1. 輸出標準 & 策略',
+        },
+        2: { 
+            top: { title: '輔 (園區/營運)', sub: '場景落地核心 · 價值驗證', tag: '生態載體', colorClass: 'bg-wing-right' },
+            left: { title: '主 (平台 & 產品)', sub: '技術賦能', boxDesc: '數智大腦', boxDesc2: '賦予園區思考能力', colorClass: 'bg-core' },
+            right: { title: '配 (投資)', sub: '資本賦能', boxDesc: '引入夥伴', boxDesc2: '填補生態缺口', colorClass: 'bg-wing-left' },
+            lineText: '2. 場景驗證 & 落地',
+        },
+        3: { 
+            top: { title: '配 (投資)', sub: '系統之系統 · 資本連結', tag: '資本連結', colorClass: 'bg-wing-left' },
+            left: { title: '輔 (園區/營運)', sub: '實體資產', boxDesc: '資產運營', boxDesc2: '穩定的現金流', colorClass: 'bg-wing-right' },
+            right: { title: '主 (平台 & 產品)', sub: '核心靈魂', boxDesc: '技術迭代', boxDesc2: '持續進化標準', colorClass: 'bg-core' },
+            lineText: '3. 資本連結 & 擴張',
+        }
+    };
+
+    function renderCycleDiagram(phase) {
+        const cfg = cyclePhaseConfig[phase];
+        const container = document.getElementById('cycle-diagram-container');
+        
+        if (!container) return; 
+
+        container.innerHTML = `
+            <div class="w-full max-w-4xl cycle-fade-in flex flex-col items-center">
+                
+                <!-- 1. TOP NODE -->
+                <div class="relative w-full md:w-3/5 z-20 mb-1">
+                    <div class="${cfg.top.colorClass} text-white py-6 px-8 rounded-xl text-center relative shadow-md">
+                        <h3 class="text-2xl font-bold mb-1">${cfg.top.title}</h3>
+                        <p class="text-sm font-light opacity-90">${cfg.top.sub}</p>
+                        <div class="absolute -bottom-3 left-1/2 transform -translate-x-1/2 z-30">
+                            <div class="bg-slate-700 text-white text-xs py-1 px-4 rounded-full shadow-md font-semibold border-2 border-white">
+                                ${cfg.top.tag}
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2. TREE LINES & LABEL -->
+                <div class="flex flex-col items-center w-full relative z-10 h-24">
+                    <div class="h-6 w-px cycle-tree-line mt-1"></div>
+                    <div class="bg-white border border-slate-200 text-slate-500 font-semibold text-xs px-4 py-1 rounded-full shadow-sm z-10 my-2">
+                        ${cfg.lineText}
+                    </div>
+                    <div class="w-4/5 h-px cycle-tree-line relative">
+                        <div class="absolute left-0 -top-px h-4 w-px cycle-tree-line"></div>
+                        <div class="absolute right-0 -top-px h-4 w-px cycle-tree-line"></div>
+                    </div>
+                </div>
+
+                <!-- 3. BOTTOM NODES -->
+                <div class="w-full grid grid-cols-1 md:grid-cols-2 gap-8 relative">
+                    
+                    <!-- Left Card -->
+                    <div class="h-full">
+                        <div class="${cfg.left.colorClass} text-white p-6 rounded-xl h-full flex flex-col shadow-md">
+                            <div class="text-center mb-4">
+                                <h3 class="text-xl font-bold">${cfg.left.title}</h3>
+                                <p class="text-xs font-light opacity-80">${cfg.left.sub}</p>
+                            </div>
+                            <div class="bg-white/20 rounded-lg p-4 text-sm mt-auto">
+                                <p><span class="font-bold">職責：</span>${cfg.left.boxDesc}</p>
+                                <p><span class="font-bold">行動：</span>${cfg.left.boxDesc2}</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Middle Text -->
+                    <div class="hidden md:flex flex-col items-center justify-center absolute inset-0 pointer-events-none text-slate-400 text-xs font-semibold">
+                        <div class="flex items-center gap-1">
+                            <span class="text-lg">⇄</span>
+                            <span>互補</span>
+                        </div>
+                        <div class="flex items-center gap-1 mt-2">
+                            <span class="text-lg">⇄</span>
+                            <span>共享</span>
+                        </div>
+                    </div>
+
+                    <!-- Right Card -->
+                    <div class="h-full">
+                        <div class="${cfg.right.colorClass} text-white p-6 rounded-xl h-full flex flex-col shadow-md">
+                            <div class="text-center mb-4">
+                                <h3 class="text-xl font-bold">${cfg.right.title}</h3>
+                                <p class="text-xs font-light opacity-80">${cfg.right.sub}</p>
+                            </div>
+                            <div class="bg-white/20 rounded-lg p-4 text-sm mt-auto">
+                                <p><span class="font-bold">職責：</span>${cfg.right.boxDesc}</p>
+                                <p><span class="font-bold">行動：</span>${cfg.right.boxDesc2}</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        `;
+    }
+
+    function switchCyclePhase(phaseNum) {
+        const btns = document.querySelectorAll('.cycle-tab-btn');
+        btns.forEach((btn) => btn.classList.remove('active'));
+        
+        const activeBtn = document.getElementById(`cycle-tab-${phaseNum}`);
+        if(activeBtn) activeBtn.classList.add('active');
+        
+        renderCycleDiagram(phaseNum);
+    }
+
     // Secret Page Logic
     function openSecretPage() {
-        closeArticle(); // Close normal modal if open
+        closeArticle(); 
         const secretOverlay = document.getElementById('secret-page-overlay');
         secretOverlay.classList.add('active');
-        document.body.style.overflow = 'hidden'; // Lock scroll on main body
+        document.body.style.overflow = 'hidden'; 
     }
 
     function closeSecretPage() {
         const secretOverlay = document.getElementById('secret-page-overlay');
         secretOverlay.classList.remove('active');
-        document.body.style.overflow = ''; // Unlock scroll
+        document.body.style.overflow = ''; 
     }
 
     // Scroll Progress Logic for Modal
@@ -1628,32 +2428,19 @@ a);requestAnimationFrame(function(){g(document.body)})})}var l=["material-icons"
         }
     });
     
-    // Download Function - UPDATED to clean up internal scripts before downloading if necessary, but robust default method is usually fine for static content.
+    // Download Function
     function downloadPage() {
-        // Clone the document to manipulate it before saving
-        const docClone = document.documentElement.cloneNode(true);
-        
-        // Remove the overlay/modal active states to save in clean state
-        const modals = docClone.querySelectorAll('.active');
-        modals.forEach(el => el.classList.remove('active'));
-        
-        // Remove style override on body
-        const body = docClone.querySelector('body');
-        body.style.overflow = '';
-        
-        const htmlContent = docClone.outerHTML;
+        const htmlContent = document.documentElement.outerHTML;
         const blob = new Blob([htmlContent], { type: 'text/html' });
         const url = URL.createObjectURL(blob);
         const a = document.createElement('a');
         a.href = url;
-        a.download = 'BusinessWeekly_CoverStory_300378_Strategy_Edition.html';
+        a.download = 'business_weekly_cover_story_300378.html';
         document.body.appendChild(a);
         a.click();
         document.body.removeChild(a);
         URL.revokeObjectURL(url);
     }
 </script>
-
-
 
 </body></html>
